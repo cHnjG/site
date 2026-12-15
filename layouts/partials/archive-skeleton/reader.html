@@ -1,0 +1,165 @@
+{{/* 从作品索引获取当前页及章节导航。 */}}
+{{ $r := dict }}
+{{ with .File }}
+    {{ with index $.Site.Data.archive.pages .Path }}
+        {{ $r = . }}
+    {{ end }}
+{{ end }}
+
+{{ $has := ne (len $r) 0 }}
+{{ $entry := and $has $r.is_entry }}
+{{ $title := .Title }}
+{{ if $has }}
+    {{ $title = $r.title }}
+{{ end }}
+
+{{/* 作品入口：保留原网址，以第一章作为目录下方的正文。 */}}
+{{ $reading := . }}
+{{ $nav := $r }}
+{{ $notePage := . }}
+
+{{ if $has }}
+    {{ if $entry }}
+        {{ with index $r.chapters 0 }}
+            {{ $first := . }}
+            {{ with $.Site.GetPage (printf "/%s" (strings.TrimSuffix ".md" $first.path)) }}
+                {{ $reading = . }}
+                {{ with index $.Site.Data.archive.pages $first.path }}
+                    {{ $nav = . }}
+                {{ end }}
+            {{ else }}
+                {{ warnf "Archive first chapter missing: %s" $first.path }}
+            {{ end }}
+        {{ end }}
+    {{ else }}
+        {{ with .Site.GetPage (strings.TrimSuffix "/" $r.entry_url) }}
+            {{ $notePage = . }}
+        {{ end }}
+    {{ end }}
+{{ end }}
+
+<!doctype html>
+<html lang="zh-CN">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>{{ .Title }} | {{ .Site.Title }}</title>
+        <link rel="canonical" href="{{ .Permalink }}">
+        <meta property="og:title" content="{{ .Title }}">
+        <meta property="og:url" content="{{ .Permalink }}">
+        <link rel="icon" href="{{ "favicon.png" | relURL }}">
+        <link rel="stylesheet" href="https://use.typekit.net/apj8onq.css">
+        <link rel="stylesheet" href="{{ "archive-skeleton/archive.css" | relURL }}">
+        <link rel="stylesheet" href="{{ "archive-skeleton/map.css" | relURL }}">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aplayer/dist/APlayer.min.css">
+        <script src="https://cdn.jsdelivr.net/npm/aplayer/dist/APlayer.min.js"></script>
+        <script defer src="{{ "archive-skeleton/archive.js" | relURL }}"></script>
+        <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
+    </head>
+    <body class="reader-body">
+        <main class="book{{ if $entry }} is-toc-open{{ end }}"{{ if $entry }} data-default-toc="true"{{ end }}>
+
+            <!-- 页眉：返回首页 / 作品目录 -->
+            <header class="book-bar">
+                <a class="book-home" href="{{ .Site.Home.RelPermalink }}" aria-label="返回首页">←</a>
+                <button type="button" data-toc-toggle aria-controls="book-toc"
+                    aria-expanded="{{ if $entry }}true{{ else }}false{{ end }}" aria-label="目录">
+                    <span class="book-menu-title">{{ $title }}</span>
+                    <span class="book-menu-symbol" aria-hidden="true">{{ if $entry }}×{{ else }}≡{{ end }}</span>
+                </button>
+            </header>
+
+            <!-- 目录与阅读预警便签 -->
+            <nav class="book-toc" id="book-toc" aria-label="作品章节目录"{{ if not $entry }} hidden{{ end }}>
+                <div class="toc-layout">
+                    <div class="toc-listing">
+                        <ul>
+                            {{ if $has }}
+                            {{ range $r.chapters }}
+                            <li><a href="{{ .url | relURL }}"{{ if eq .path $reading.File.Path }} aria-current="page"{{ end }}>{{ .title }}</a>
+                            </li>
+                            {{ end }}
+                            {{ else }}
+                            <li><a href="#book-top">{{ .Title }}</a>
+                            </li>
+                            {{ end }}
+                        </ul>
+                        {{ if $has }}
+                        {{ with $r.parent }}
+                        <p class="toc-return"><a href="{{ .url | relURL }}">{{ .title }}</a>
+                        </p>
+                        {{ end }}
+                        {{ end }}
+                        <p class="toc-return toc-home"><a href="{{ .Site.Home.RelPermalink }}">返回总目录</a>
+                        </p>
+                    </div>
+                    {{ if and $has (or $entry (ne $notePage.RelPermalink .RelPermalink)) }}
+                    {{ partial "archive-skeleton/entry-note.html" $notePage }}
+                    {{ end }}
+                </div>
+            </nav>
+
+            <!-- 阅读页正文 -->
+            <div class="book-content"{{ if $entry }} inert{{ end }}>
+                <header class="book-title book-top" id="book-top">
+                    {{ if and $has (not $nav.is_entry) }}
+                    <p class="work-name">{{ printf "%02d" (int $nav.number) }}
+                    </p>
+                    {{ end }}
+                    <h1>
+                    {{ $reading.Title }}
+                    </h1>
+                </header>
+                {{/* 正文处理：仅调整网页显示，不修改小说原稿。 */}}
+                {{ $body := replaceRE `(?is)<style\b[^>]*>.*?</style\s*>` "" $reading.Content }}
+                {{ range findRE `(?is)style\s*=\s*"[^"]*"` $body }}
+                {{ $old := . }}
+                {{ $style := strings.TrimPrefix `style="` $old }}
+                {{ $style = strings.TrimSuffix `"` $style }}
+                {{ $style = replaceRE `(?i)(^|;)\s*(color|background|background-color|font-family)\s*:[^;]*` "$1" $style }}
+                {{ $body = replace $body $old (printf `style="%s"` $style) }}
+                {{ end }}
+                {{ if and $has $nav.next }}
+                {{ $body = replaceRE `(?is)<p\b[^>]*>\s*→\s*(?:&emsp;|&nbsp;|&#8195;|\s|　)*<a\b[^>]*href=["'][^"']*/stories/[^"']+["'][^>]*>[^<]*</a>\s*</p>` "" $body }}
+                {{ end }}
+                {{/* 仅在网页渲染时清除段首全角空格、不换行空格；保留空白分段。 */}}
+                {{ $body = replaceRE `(?i)(<p\b[^>]*>)(?:[ \t\r\n]*(?:　|\x{00a0}|&nbsp;|&#160;|&#x0*a0;|&emsp;|&#8195;|&#x2003;))+([^\s　\x{00a0}<&])` "$1$2" $body }}
+                <article class="book-text">
+                    {{ $body | safeHTML }}
+                </article>
+                {{ if not $reading.Date.IsZero }}
+                <p class="reader-date">
+                {{ $reading.Date.Format "2006.01.02" }}
+                </p>
+                {{ end }}
+
+                <!-- 上一章、页码、下一章 -->
+                <footer class="book-footer" id="book-end">
+                    {{ if and $has $nav.prev }}<a href="{{ $nav.prev | relURL }}" aria-label="上一节">←</a>
+                    {{ else if and $has (not $nav.is_entry) }}<a href="{{ $r.entry_url | relURL }}">← 目录</a>
+                    {{ else }}<a href="{{ .Site.Home.RelPermalink }}">← Index</a>
+                    {{ end }}<span>
+                    {{ if and $has (not $nav.is_entry) }}
+                    {{ printf "%02d" (int $nav.number) }}
+                    {{ else }}
+                    {{ if $entry }}Index{{ else }}01{{ end }}
+                    {{ end }}</span>
+                    {{ if and $has $nav.next }}<a href="{{ $nav.next | relURL }}" aria-label="下一节">→</a>
+                    {{ else if $has }}<a href="{{ $r.entry_url | relURL }}">目录 ↗</a>
+                    {{ else }}<a href="{{ .Site.Home.RelPermalink }}">Index ↗</a>
+                    {{ end }}
+                </footer>
+                {{ if ne $reading.Section "works" }}
+                <section class="book-comments">
+                    <div id="tcomment">
+                    </div>
+                </section>
+                {{ end }}
+            </div>
+        </main>
+        {{ if ne $reading.Section "works" }}<script src="https://cdn.jsdelivr.net/npm/twikoo@1.7.9/dist/twikoo.all.min.js"></script>
+        <script>if(window.twikoo)twikoo.init({envId:'https://comment.jiaozhong.xyz',el:'#tcomment',lang:'zh-CN',path:new URL({{ $reading.RelPermalink }},location.origin).pathname});</script>
+        {{ end }}
+    </body>
+</html>
+
