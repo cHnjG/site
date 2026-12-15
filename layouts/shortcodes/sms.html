@@ -1,0 +1,69 @@
+{{/* 每个入口仅渲染截至当前情节已经收到的短信。 */}}
+{{- $data := .Site.Data.whys_sms -}}
+{{- $stage := .Get "stage" -}}
+{{- $count := int (index $data.stages $stage) -}}
+{{- $view := .Get "view" | default "inbox" -}}
+{{- $latest := index $data.messages (sub $count 1) -}}
+{{- $id := printf "whys-sms-%d" .Ordinal -}}
+<div class="whys-sms-entry">
+    <button class="whys-sms-trigger" type="button" data-whys-open aria-haspopup="dialog" aria-controls="{{ $id }}">
+        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            {{ if eq $view "trash" }}<path d="M4 6h16M9 6V3h6v3m3 0-1 15H7L6 6m4 4v7m4-7v7"/>{{ else }}<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>{{ end }}
+        </svg>
+        <span>{{ if eq $view "trash" }}回收站 · 1 条信息{{ else }}新信息 · 刚刚{{ end }}</span>
+    </button>
+    <dialog class="whys-sms" id="{{ $id }}" aria-label="短信" data-stage="{{ $stage }}" data-view="{{ $view }}">
+        <header class="whys-sms-header">
+            <div class="whys-sms-status">
+                <span>7月24日&nbsp; {{ $latest.time }}</span>
+                <svg viewBox="0 0 54 14" width="54" height="14" fill="currentColor" aria-hidden="true">
+                    <rect x="0" y="9" width="3" height="4" rx="1"/><rect x="5" y="6" width="3" height="7" rx="1"/><rect x="10" y="3" width="3" height="10" rx="1"/><rect x="15" y="0" width="3" height="13" rx="1"/>
+                    <rect x="27" y="2" width="23" height="10" rx="2" fill="none" stroke="currentColor"/><rect x="29" y="4" width="19" height="6" rx="1"/><path d="M52 5v4" stroke="currentColor" stroke-width="2"/>
+                </svg>
+            </div>
+            <div class="whys-sms-nav">
+                <button type="button" class="whys-sms-close" data-whys-close aria-label="返回正文">‹</button>
+                <div class="whys-sms-person">
+                    <div class="whys-sms-avatar" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2Z"/></svg></div>
+                    <span data-whys-title>未知号码</span>
+                </div>
+                <button type="button" class="whys-sms-trash" data-whys-trash>回收站<span data-whys-trash-count> (1)</span></button>
+            </div>
+        </header>
+        <div class="whys-sms-scroll" data-whys-scroll tabindex="0" aria-label="短信记录">
+            <div data-whys-inbox>
+                {{ range $i, $message := first $count $data.messages }}
+                    <div class="whys-sms-message"{{ if eq $i 0 }} data-whys-recovered{{ if eq $stage "2" }} hidden{{ end }}{{ end }}>
+                        <div class="whys-sms-time">{{ if eq $i (sub $count 1) }}刚刚{{ else }}7月24日 {{ $message.time }}{{ end }}</div>
+                        <div class="whys-sms-bubble">
+                            {{ range $message.paragraphs }}<div class="whys-sms-paragraph">{{ . }}</div>{{ end }}
+                        </div>
+                    </div>
+                {{ end }}
+            </div>
+            <div data-whys-bin hidden>
+                {{ $first := index $data.messages 0 }}
+                <div class="whys-sms-message" data-whys-deleted>
+                    <div class="whys-sms-time">7月24日 {{ $first.time }}</div>
+                    <div class="whys-sms-bubble">{{ range $first.paragraphs }}<div class="whys-sms-paragraph">{{ . }}</div>{{ end }}</div>
+                </div>
+                <div class="whys-sms-empty" data-whys-empty hidden>没有已删除的信息</div>
+            </div>
+        </div>
+        <footer class="whys-sms-footer">
+            <div data-whys-composer class="whys-sms-composer" aria-hidden="true"><span>短信</span><span>↑</span></div>
+            <button type="button" class="whys-sms-restore" data-whys-restore hidden>恢复此信息</button>
+            <button type="button" class="whys-sms-return" data-whys-close>返回正文</button>
+        </footer>
+    </dialog>
+    <noscript>
+        <details class="whys-sms-fallback">
+            <summary>查看短信（文字版）</summary>
+            {{ if eq $view "trash" }}
+                {{ range (index $data.messages 0).paragraphs }}<p>{{ . }}</p>{{ end }}
+            {{ else }}
+                {{ range $latest.paragraphs }}<p>{{ . }}</p>{{ end }}
+            {{ end }}
+        </details>
+    </noscript>
+</div>

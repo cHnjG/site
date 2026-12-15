@@ -54,6 +54,10 @@
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aplayer/dist/APlayer.min.css">
         <script src="https://cdn.jsdelivr.net/npm/aplayer/dist/APlayer.min.js"></script>
         <script defer src="{{ "archive-skeleton/archive.js" | relURL }}"></script>
+        {{ if $reading.HasShortcode "sms" }}
+        <link rel="stylesheet" href="{{ "100000-whys/sms.css" | relURL }}">
+        <script defer src="{{ "100000-whys/sms.js" | relURL }}"></script>
+        {{ end }}
         <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
     </head>
     <body class="reader-body">
