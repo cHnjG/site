@@ -1,0 +1,3271 @@
+{
+  "works": [
+    {
+      "title": "苹果",
+      "url": "/works/apple/",
+      "path": "works/apple.md",
+      "column": "long",
+      "summary": "&emsp;&emsp;aka我的入坑实录，现背下的一些短篇，写写个人对二位感情变化的理解。每一篇都可以单独食用，没有剧情的连接，仅仅是时间线上有延续。故事发展的时间线顺序是，水手→海洋→抛锚→跳水→冬泳→平原→愚人→夜奔，实际的写作顺序是，愚人→抛锚→跳水→冬泳→平原→海洋→水手→夜奔。这个系列开始于2025.05.23，完成于2025.07.15，除去字符数共计56,365字。现在回看觉得很粗糙，有时间想修一下。",
+      "chapters": [
+        {
+          "title": "抛锚",
+          "url": "/posts/抛锚/",
+          "path": "posts/抛锚.md"
+        },
+        {
+          "title": "跳水",
+          "url": "/posts/跳水/",
+          "path": "posts/跳水.md"
+        },
+        {
+          "title": "冬泳",
+          "url": "/posts/冬泳/",
+          "path": "posts/冬泳.md"
+        },
+        {
+          "title": "平原",
+          "url": "/posts/平原/",
+          "path": "posts/平原.md"
+        },
+        {
+          "title": "愚人",
+          "url": "/posts/愚人/",
+          "path": "posts/愚人.md"
+        },
+        {
+          "title": "海洋",
+          "url": "/posts/海洋/",
+          "path": "posts/海洋.md"
+        },
+        {
+          "title": "水手",
+          "url": "/posts/水手/",
+          "path": "posts/水手.md"
+        },
+        {
+          "title": "夜奔",
+          "url": "/posts/夜奔/",
+          "path": "posts/夜奔.md"
+        }
+      ]
+    },
+    {
+      "title": "今夜，我们不再关心人类",
+      "url": "/posts/今夜我们不再关心人类/",
+      "path": "posts/今夜我们不再关心人类.md",
+      "column": "long",
+      "summary": "&emsp;&emsp;当陈楚生和王栎鑫成为海豚驯养员。时代与地点都模糊处理了，参考了一些长三角地区的情况。极度缓慢更新中，由于战线拉得太长，所以每一章节的书写都产生了微妙的变化，但请不要怀疑都是我写的。。。本质上是一个“没有明天”的故事，写c6的时候意外发现一首歌很适合小海豚，请听刺猬的《最后，我们会一起去海边》。开始于2025.07.23。结束于2026.05.29。",
+      "chapters": [
+        {
+          "title": "7月11日 大雨",
+          "url": "/stories/小海豚/c1/",
+          "path": "stories/小海豚/c1.md"
+        },
+        {
+          "title": "7月12日 晴",
+          "url": "/stories/小海豚/c2/",
+          "path": "stories/小海豚/c2.md"
+        },
+        {
+          "title": "7月25日 晴",
+          "url": "/stories/小海豚/c3/",
+          "path": "stories/小海豚/c3.md"
+        },
+        {
+          "title": "8月22日 多云转晴",
+          "url": "/stories/小海豚/c4/",
+          "path": "stories/小海豚/c4.md"
+        },
+        {
+          "title": "9月20日 台风",
+          "url": "/stories/小海豚/c5/",
+          "path": "stories/小海豚/c5.md"
+        },
+        {
+          "title": "10月2日 晴",
+          "url": "/stories/小海豚/c6/",
+          "path": "stories/小海豚/c6.md"
+        },
+        {
+          "title": "12月24日 晴",
+          "url": "/stories/小海豚/c7/",
+          "path": "stories/小海豚/c7.md"
+        },
+        {
+          "title": "2月1日 晴",
+          "url": "/stories/小海豚/c8/",
+          "path": "stories/小海豚/c8.md"
+        }
+      ]
+    },
+    {
+      "title": "反进化",
+      "url": "/works/anti-evolution/",
+      "path": "works/anti-evolution.md",
+      "column": "long",
+      "summary": "&emsp;&emsp;另一种可能性中楚鑫的这十几年，以王栎鑫第一人称为主，同时涉及多人的视角切换，比如陈楚生，比如刘云。这个世界没有再就业合体，其余设定与时间线基本遵循现实状况，不那么典型的破镜重圆故事（最好还是别对我的he抱有期待（x）所以，道德全瑕，请不要审判我笔下他们的任何行为，三观是没有的，人物是ooc的，爱是要做的，妻子是在场的。文中涉及直接的性描写，心理疾病与创伤，出轨等等行为，如果能接受再阅读。对文中所有人致歉，他们做这些都是被我逼的。最后建议您听陈楚生和王栎鑫各自翻唱过的达尔文，是该系列标题的灵感来源。开始于2025.08.15。",
+      "chapters": [
+        {
+          "title": "颐和园",
+          "url": "/posts/颐和园/",
+          "path": "posts/颐和园.md"
+        },
+        {
+          "title": "海南的雪",
+          "url": "/posts/海南的雪/",
+          "path": "posts/海南的雪.md"
+        },
+        {
+          "title": "天国",
+          "url": "/posts/天国/",
+          "path": "posts/天国.md"
+        }
+      ]
+    },
+    {
+      "title": "绿洲",
+      "url": "/posts/绿洲/",
+      "path": "posts/绿洲.md",
+      "column": "long",
+      "summary": "&emsp;&emsp;站街，然而非典型站街，不是一个传统意义上的爱和救赎的故事，这里也没有好人和坏人，只有普通人。可以看成是，把关系推到极端以后我会如何爱你……这样的东西？有很多性，很多不堪的，带来创伤的，一些纠缠，总而言之可能和你想象的站街不一样！但该有的都有（）意思是不洁、路人等等等，不太轻松的故事。“绿洲”是火红色的，是沙漠中带来生存欲望的东西，是“沼泽”，是一种幻觉。<br>",
+      "chapters": [
+        {
+          "title": "火鸟",
+          "url": "/stories/绿洲/火鸟/",
+          "path": "stories/绿洲/火鸟.md"
+        },
+        {
+          "title": "火星",
+          "url": "/stories/绿洲/火星/",
+          "path": "stories/绿洲/火星.md"
+        },
+        {
+          "title": "火舌",
+          "url": "/stories/绿洲/火舌/",
+          "path": "stories/绿洲/火舌.md"
+        },
+        {
+          "title": "火海",
+          "url": "/stories/绿洲/火海/",
+          "path": "stories/绿洲/火海.md"
+        },
+        {
+          "title": "火场",
+          "url": "/stories/绿洲/火场/",
+          "path": "stories/绿洲/火场.md"
+        },
+        {
+          "title": "火种",
+          "url": "/stories/绿洲/火种/",
+          "path": "stories/绿洲/火种.md"
+        },
+        {
+          "title": "火神",
+          "url": "/stories/绿洲/火神/",
+          "path": "stories/绿洲/火神.md"
+        },
+        {
+          "title": "火把",
+          "url": "/stories/绿洲/火把/",
+          "path": "stories/绿洲/火把.md"
+        }
+      ]
+    },
+    {
+      "title": "水门",
+      "url": "/posts/水门/",
+      "path": "posts/水门.md",
+      "column": "short",
+      "summary": "&emsp;&emsp;暂时放在这里，本来有想法和苹果一样写一个系列的，因为苹果偏王栎鑫视角，想写一些偏陈楚生视角下的故事。水门写于725当日，由于一首行走的鱼，我展开了合理的（并非）联想，大肆释放我的写作怪癖与烂梗与私心，极其意识流的不知所云的一篇，但也正是这样，我拥有了一次，真的像水像“流”的写作体验。于2025.07.26。",
+      "chapters": []
+    },
+    {
+      "title": "落水狗",
+      "url": "/posts/落水狗/",
+      "path": "posts/落水狗.md",
+      "column": "short",
+      "summary": "&emsp;&emsp;落水狗可以说是寻找声音的旅程，就如朋友所说，是让人觉得很“安全”的文章。<br>\n          &emsp;&emsp;起源于2025.10.25大莲花团演，在那些没有见面的日子，和终于见到面的日子里会发生的事，“见不到你的时候，我不知道自己原来这么想你”。现实并不一定总是抓马、狗血、精疲力尽，也可以迷惑，可以不说话，可以互相思念，可以吐槽，可以把一切都交给明天。开始于2025.11.02，完成于2025.11.13。",
+      "chapters": []
+    },
+    {
+      "title": "一些次要的时刻",
+      "url": "/posts/一些次要的时刻/",
+      "path": "posts/一些次要的时刻.md",
+      "column": "short",
+      "summary": "&emsp;&emsp;可当作落水狗的补充视角。捡到了王栎鑫的笔记本，翻开看看他写了什么。<br>\n          &emsp;&emsp;时间线主要是2025年，那些不太重要的，却又可能存在一些意义的时刻。题目来源是卧轨的火车这个乐队的同名专辑，如果你看到长而充满文艺比气质的题目大都来自华语独立乐队歌词或是台湾作家的诗句。次要的时刻，某种程度也是我对现在的王栎鑫的理解，对他们关系的理解，想象，和创作苹果时期，其实已经不太一样了。爱不一定非得在盛大的场合下发生，当然那也很好，但只要我们恰好都在，那“就把它称作为爱”。开始于2025.11.04，完成于2026.04.30。",
+      "chapters": [
+        {
+          "title": "江水一直流",
+          "url": "/stories/一些次要的时刻/江水一直流/",
+          "path": "stories/一些次要的时刻/江水一直流.md"
+        },
+        {
+          "title": "我决定降落在这里",
+          "url": "/stories/一些次要的时刻/我决定降落在这里/",
+          "path": "stories/一些次要的时刻/我决定降落在这里.md"
+        },
+        {
+          "title": "我对于死亡的思考如下",
+          "url": "/stories/一些次要的时刻/我对于死亡的思考如下/",
+          "path": "stories/一些次要的时刻/我对于死亡的思考如下.md"
+        },
+        {
+          "title": "常回家看看",
+          "url": "/stories/一些次要的时刻/常回家看看/",
+          "path": "stories/一些次要的时刻/常回家看看.md"
+        },
+        {
+          "title": "如果鱼有时候也做梦",
+          "url": "/stories/一些次要的时刻/如果鱼有时候也做梦/",
+          "path": "stories/一些次要的时刻/如果鱼有时候也做梦.md"
+        },
+        {
+          "title": "没有风的地方",
+          "url": "/stories/一些次要的时刻/没有风的地方/",
+          "path": "stories/一些次要的时刻/没有风的地方.md"
+        }
+      ]
+    },
+    {
+      "title": "烧船",
+      "url": "/posts/烧船/",
+      "path": "posts/烧船.md",
+      "column": "short",
+      "summary": "&emsp;&emsp;联文读者点餐，本块面包的原料是，警察x法医+出租屋+背德，看似很爽的设定又被我拿去写狗血文艺片风格的故事了。本文第三节血观音是被什么东西x附体后的产物，非常失控，建议您阅读前做好心理准备。<br>\n        &emsp;&emsp;文章涉及人称和视角的切换，跳跃的时间线，以及，一旦说了就构成剧透的元素。总之这是目前我写过比较，限制级的内容，包含直接的性描写，未成年性行为，暴力，创伤，如果能接受以上预警和一些我无法透露的预警，那么，请您阅读我的大作（不是）。",
+      "chapters": [
+        {
+          "title": "一个廉价的夜晚",
+          "url": "/stories/shaochuan/一个廉价的夜晚/",
+          "path": "stories/shaochuan/一个廉价的夜晚.md"
+        },
+        {
+          "title": "情殺案",
+          "url": "/stories/shaochuan/情殺案/",
+          "path": "stories/shaochuan/情殺案.md"
+        },
+        {
+          "title": "血观音",
+          "url": "/stories/shaochuan/血观音/",
+          "path": "stories/shaochuan/血观音.md"
+        },
+        {
+          "title": "请，超度我",
+          "url": "/stories/shaochuan/请超度我/",
+          "path": "stories/shaochuan/请超度我.md"
+        }
+      ]
+    },
+    {
+      "title": "在水之涘",
+      "url": "/works/waterside/",
+      "path": "works/waterside.md",
+      "column": "short",
+      "summary": "&emsp;&emsp;现背故事，独立短篇，但可以看成是同一个故事线。有一点点小圈，一点点背德，狗与主人，偶尔还有张远（。）<br>",
+      "chapters": [
+        {
+          "title": "滩涂",
+          "url": "/posts/滩涂/",
+          "path": "posts/滩涂.md"
+        },
+        {
+          "title": "劈你的雷正在路上",
+          "url": "/posts/劈你的雷正在路上/",
+          "path": "posts/劈你的雷正在路上.md"
+        }
+      ]
+    },
+    {
+      "title": "十万个为什么",
+      "url": "/posts/十万个为什么/",
+      "path": "posts/十万个为什么.md",
+      "column": "short",
+      "summary": "&emsp;&emsp;0725生日联产，请喝！一杯致幻的餐后酒🍷<br>\n        &emsp;&emsp;起源是想写九号房间加一点点宇编风格的东西，但已经很难把它称作九号房间。。于是变成一篇各方面都失败的四不像，唯一能够确定的是现背。四不像指，末日/九号房间/搞笑/科幻（吧），总而言之是完全的没有涉及，完全的背叛，并且完全的没有逻辑。<br>\n        &emsp;&emsp;当25号来临的时候，抬起头吧，你会看到宇宙送给你的礼物。",
+      "chapters": [
+        {
+          "title": "再见，北京。",
+          "url": "/stories/十万个为什么/再见北京/",
+          "path": "stories/十万个为什么/再见北京.md"
+        },
+        {
+          "title": "再见，天王星。",
+          "url": "/stories/十万个为什么/再见天王星/",
+          "path": "stories/十万个为什么/再见天王星.md"
+        },
+        {
+          "title": "再见，2007。",
+          "url": "/stories/十万个为什么/再见2007/",
+          "path": "stories/十万个为什么/再见2007.md"
+        },
+        {
+          "title": "再见，热带鱼。",
+          "url": "/stories/十万个为什么/再见热带鱼/",
+          "path": "stories/十万个为什么/再见热带鱼.md"
+        },
+        {
+          "title": "再见，栎鑫。",
+          "url": "/stories/十万个为什么/再见栎鑫/",
+          "path": "stories/十万个为什么/再见栎鑫.md"
+        }
+      ]
+    },
+    {
+      "title": "大世界",
+      "url": "/posts/大世界/",
+      "path": "posts/大世界.md",
+      "column": "short",
+      "summary": "&emsp;&emsp;写给这一年。<br>",
+      "chapters": [
+        {
+          "title": "威尼斯人",
+          "url": "/stories/大世界/威尼斯人/",
+          "path": "stories/大世界/威尼斯人.md"
+        },
+        {
+          "title": "玉龙雪山",
+          "url": "/stories/大世界/玉龙雪山/",
+          "path": "stories/大世界/玉龙雪山.md"
+        }
+      ]
+    },
+    {
+      "title": "夜以继日",
+      "url": "/posts/夜以继日/",
+      "path": "posts/夜以继日.md",
+      "column": "short",
+      "summary": "&emsp;&emsp;现背前提的非典型包养关系，不符合你对该题材的任何想象。<br>",
+      "chapters": [
+        {
+          "title": "关下灯",
+          "url": "/stories/夜以继日/关下灯/",
+          "path": "stories/夜以继日/关下灯.md"
+        },
+        {
+          "title": "红眼睛",
+          "url": "/stories/夜以继日/红眼睛/",
+          "path": "stories/夜以继日/红眼睛.md"
+        }
+      ]
+    }
+  ],
+  "pages": {
+    "works/apple.md": {
+      "title": "苹果",
+      "entry_url": "/works/apple/",
+      "is_entry": true,
+      "chapters": [
+        {
+          "title": "抛锚",
+          "url": "/posts/抛锚/",
+          "path": "posts/抛锚.md"
+        },
+        {
+          "title": "跳水",
+          "url": "/posts/跳水/",
+          "path": "posts/跳水.md"
+        },
+        {
+          "title": "冬泳",
+          "url": "/posts/冬泳/",
+          "path": "posts/冬泳.md"
+        },
+        {
+          "title": "平原",
+          "url": "/posts/平原/",
+          "path": "posts/平原.md"
+        },
+        {
+          "title": "愚人",
+          "url": "/posts/愚人/",
+          "path": "posts/愚人.md"
+        },
+        {
+          "title": "海洋",
+          "url": "/posts/海洋/",
+          "path": "posts/海洋.md"
+        },
+        {
+          "title": "水手",
+          "url": "/posts/水手/",
+          "path": "posts/水手.md"
+        },
+        {
+          "title": "夜奔",
+          "url": "/posts/夜奔/",
+          "path": "posts/夜奔.md"
+        }
+      ],
+      "number": 0,
+      "prev": "",
+      "next": "/posts/抛锚/",
+      "parent": null
+    },
+    "posts/抛锚.md": {
+      "title": "苹果",
+      "entry_url": "/works/apple/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "抛锚",
+          "url": "/posts/抛锚/",
+          "path": "posts/抛锚.md"
+        },
+        {
+          "title": "跳水",
+          "url": "/posts/跳水/",
+          "path": "posts/跳水.md"
+        },
+        {
+          "title": "冬泳",
+          "url": "/posts/冬泳/",
+          "path": "posts/冬泳.md"
+        },
+        {
+          "title": "平原",
+          "url": "/posts/平原/",
+          "path": "posts/平原.md"
+        },
+        {
+          "title": "愚人",
+          "url": "/posts/愚人/",
+          "path": "posts/愚人.md"
+        },
+        {
+          "title": "海洋",
+          "url": "/posts/海洋/",
+          "path": "posts/海洋.md"
+        },
+        {
+          "title": "水手",
+          "url": "/posts/水手/",
+          "path": "posts/水手.md"
+        },
+        {
+          "title": "夜奔",
+          "url": "/posts/夜奔/",
+          "path": "posts/夜奔.md"
+        }
+      ],
+      "number": 1,
+      "prev": "",
+      "next": "/posts/跳水/",
+      "parent": null
+    },
+    "posts/跳水.md": {
+      "title": "苹果",
+      "entry_url": "/works/apple/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "抛锚",
+          "url": "/posts/抛锚/",
+          "path": "posts/抛锚.md"
+        },
+        {
+          "title": "跳水",
+          "url": "/posts/跳水/",
+          "path": "posts/跳水.md"
+        },
+        {
+          "title": "冬泳",
+          "url": "/posts/冬泳/",
+          "path": "posts/冬泳.md"
+        },
+        {
+          "title": "平原",
+          "url": "/posts/平原/",
+          "path": "posts/平原.md"
+        },
+        {
+          "title": "愚人",
+          "url": "/posts/愚人/",
+          "path": "posts/愚人.md"
+        },
+        {
+          "title": "海洋",
+          "url": "/posts/海洋/",
+          "path": "posts/海洋.md"
+        },
+        {
+          "title": "水手",
+          "url": "/posts/水手/",
+          "path": "posts/水手.md"
+        },
+        {
+          "title": "夜奔",
+          "url": "/posts/夜奔/",
+          "path": "posts/夜奔.md"
+        }
+      ],
+      "number": 2,
+      "prev": "/posts/抛锚/",
+      "next": "/posts/冬泳/",
+      "parent": null
+    },
+    "posts/冬泳.md": {
+      "title": "苹果",
+      "entry_url": "/works/apple/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "抛锚",
+          "url": "/posts/抛锚/",
+          "path": "posts/抛锚.md"
+        },
+        {
+          "title": "跳水",
+          "url": "/posts/跳水/",
+          "path": "posts/跳水.md"
+        },
+        {
+          "title": "冬泳",
+          "url": "/posts/冬泳/",
+          "path": "posts/冬泳.md"
+        },
+        {
+          "title": "平原",
+          "url": "/posts/平原/",
+          "path": "posts/平原.md"
+        },
+        {
+          "title": "愚人",
+          "url": "/posts/愚人/",
+          "path": "posts/愚人.md"
+        },
+        {
+          "title": "海洋",
+          "url": "/posts/海洋/",
+          "path": "posts/海洋.md"
+        },
+        {
+          "title": "水手",
+          "url": "/posts/水手/",
+          "path": "posts/水手.md"
+        },
+        {
+          "title": "夜奔",
+          "url": "/posts/夜奔/",
+          "path": "posts/夜奔.md"
+        }
+      ],
+      "number": 3,
+      "prev": "/posts/跳水/",
+      "next": "/posts/平原/",
+      "parent": null
+    },
+    "posts/平原.md": {
+      "title": "苹果",
+      "entry_url": "/works/apple/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "抛锚",
+          "url": "/posts/抛锚/",
+          "path": "posts/抛锚.md"
+        },
+        {
+          "title": "跳水",
+          "url": "/posts/跳水/",
+          "path": "posts/跳水.md"
+        },
+        {
+          "title": "冬泳",
+          "url": "/posts/冬泳/",
+          "path": "posts/冬泳.md"
+        },
+        {
+          "title": "平原",
+          "url": "/posts/平原/",
+          "path": "posts/平原.md"
+        },
+        {
+          "title": "愚人",
+          "url": "/posts/愚人/",
+          "path": "posts/愚人.md"
+        },
+        {
+          "title": "海洋",
+          "url": "/posts/海洋/",
+          "path": "posts/海洋.md"
+        },
+        {
+          "title": "水手",
+          "url": "/posts/水手/",
+          "path": "posts/水手.md"
+        },
+        {
+          "title": "夜奔",
+          "url": "/posts/夜奔/",
+          "path": "posts/夜奔.md"
+        }
+      ],
+      "number": 4,
+      "prev": "/posts/冬泳/",
+      "next": "/posts/愚人/",
+      "parent": null
+    },
+    "posts/愚人.md": {
+      "title": "苹果",
+      "entry_url": "/works/apple/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "抛锚",
+          "url": "/posts/抛锚/",
+          "path": "posts/抛锚.md"
+        },
+        {
+          "title": "跳水",
+          "url": "/posts/跳水/",
+          "path": "posts/跳水.md"
+        },
+        {
+          "title": "冬泳",
+          "url": "/posts/冬泳/",
+          "path": "posts/冬泳.md"
+        },
+        {
+          "title": "平原",
+          "url": "/posts/平原/",
+          "path": "posts/平原.md"
+        },
+        {
+          "title": "愚人",
+          "url": "/posts/愚人/",
+          "path": "posts/愚人.md"
+        },
+        {
+          "title": "海洋",
+          "url": "/posts/海洋/",
+          "path": "posts/海洋.md"
+        },
+        {
+          "title": "水手",
+          "url": "/posts/水手/",
+          "path": "posts/水手.md"
+        },
+        {
+          "title": "夜奔",
+          "url": "/posts/夜奔/",
+          "path": "posts/夜奔.md"
+        }
+      ],
+      "number": 5,
+      "prev": "/posts/平原/",
+      "next": "/posts/海洋/",
+      "parent": null
+    },
+    "posts/海洋.md": {
+      "title": "苹果",
+      "entry_url": "/works/apple/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "抛锚",
+          "url": "/posts/抛锚/",
+          "path": "posts/抛锚.md"
+        },
+        {
+          "title": "跳水",
+          "url": "/posts/跳水/",
+          "path": "posts/跳水.md"
+        },
+        {
+          "title": "冬泳",
+          "url": "/posts/冬泳/",
+          "path": "posts/冬泳.md"
+        },
+        {
+          "title": "平原",
+          "url": "/posts/平原/",
+          "path": "posts/平原.md"
+        },
+        {
+          "title": "愚人",
+          "url": "/posts/愚人/",
+          "path": "posts/愚人.md"
+        },
+        {
+          "title": "海洋",
+          "url": "/posts/海洋/",
+          "path": "posts/海洋.md"
+        },
+        {
+          "title": "水手",
+          "url": "/posts/水手/",
+          "path": "posts/水手.md"
+        },
+        {
+          "title": "夜奔",
+          "url": "/posts/夜奔/",
+          "path": "posts/夜奔.md"
+        }
+      ],
+      "number": 6,
+      "prev": "/posts/愚人/",
+      "next": "/posts/水手/",
+      "parent": null
+    },
+    "posts/水手.md": {
+      "title": "苹果",
+      "entry_url": "/works/apple/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "抛锚",
+          "url": "/posts/抛锚/",
+          "path": "posts/抛锚.md"
+        },
+        {
+          "title": "跳水",
+          "url": "/posts/跳水/",
+          "path": "posts/跳水.md"
+        },
+        {
+          "title": "冬泳",
+          "url": "/posts/冬泳/",
+          "path": "posts/冬泳.md"
+        },
+        {
+          "title": "平原",
+          "url": "/posts/平原/",
+          "path": "posts/平原.md"
+        },
+        {
+          "title": "愚人",
+          "url": "/posts/愚人/",
+          "path": "posts/愚人.md"
+        },
+        {
+          "title": "海洋",
+          "url": "/posts/海洋/",
+          "path": "posts/海洋.md"
+        },
+        {
+          "title": "水手",
+          "url": "/posts/水手/",
+          "path": "posts/水手.md"
+        },
+        {
+          "title": "夜奔",
+          "url": "/posts/夜奔/",
+          "path": "posts/夜奔.md"
+        }
+      ],
+      "number": 7,
+      "prev": "/posts/海洋/",
+      "next": "/posts/夜奔/",
+      "parent": null
+    },
+    "posts/夜奔.md": {
+      "title": "苹果",
+      "entry_url": "/works/apple/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "抛锚",
+          "url": "/posts/抛锚/",
+          "path": "posts/抛锚.md"
+        },
+        {
+          "title": "跳水",
+          "url": "/posts/跳水/",
+          "path": "posts/跳水.md"
+        },
+        {
+          "title": "冬泳",
+          "url": "/posts/冬泳/",
+          "path": "posts/冬泳.md"
+        },
+        {
+          "title": "平原",
+          "url": "/posts/平原/",
+          "path": "posts/平原.md"
+        },
+        {
+          "title": "愚人",
+          "url": "/posts/愚人/",
+          "path": "posts/愚人.md"
+        },
+        {
+          "title": "海洋",
+          "url": "/posts/海洋/",
+          "path": "posts/海洋.md"
+        },
+        {
+          "title": "水手",
+          "url": "/posts/水手/",
+          "path": "posts/水手.md"
+        },
+        {
+          "title": "夜奔",
+          "url": "/posts/夜奔/",
+          "path": "posts/夜奔.md"
+        }
+      ],
+      "number": 8,
+      "prev": "/posts/水手/",
+      "next": "",
+      "parent": null
+    },
+    "posts/今夜我们不再关心人类.md": {
+      "title": "今夜，我们不再关心人类",
+      "entry_url": "/posts/今夜我们不再关心人类/",
+      "is_entry": true,
+      "chapters": [
+        {
+          "title": "7月11日 大雨",
+          "url": "/stories/小海豚/c1/",
+          "path": "stories/小海豚/c1.md"
+        },
+        {
+          "title": "7月12日 晴",
+          "url": "/stories/小海豚/c2/",
+          "path": "stories/小海豚/c2.md"
+        },
+        {
+          "title": "7月25日 晴",
+          "url": "/stories/小海豚/c3/",
+          "path": "stories/小海豚/c3.md"
+        },
+        {
+          "title": "8月22日 多云转晴",
+          "url": "/stories/小海豚/c4/",
+          "path": "stories/小海豚/c4.md"
+        },
+        {
+          "title": "9月20日 台风",
+          "url": "/stories/小海豚/c5/",
+          "path": "stories/小海豚/c5.md"
+        },
+        {
+          "title": "10月2日 晴",
+          "url": "/stories/小海豚/c6/",
+          "path": "stories/小海豚/c6.md"
+        },
+        {
+          "title": "12月24日 晴",
+          "url": "/stories/小海豚/c7/",
+          "path": "stories/小海豚/c7.md"
+        },
+        {
+          "title": "2月1日 晴",
+          "url": "/stories/小海豚/c8/",
+          "path": "stories/小海豚/c8.md"
+        }
+      ],
+      "number": 0,
+      "prev": "",
+      "next": "/stories/小海豚/c1/",
+      "parent": null
+    },
+    "stories/小海豚/c1.md": {
+      "title": "今夜，我们不再关心人类",
+      "entry_url": "/posts/今夜我们不再关心人类/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "7月11日 大雨",
+          "url": "/stories/小海豚/c1/",
+          "path": "stories/小海豚/c1.md"
+        },
+        {
+          "title": "7月12日 晴",
+          "url": "/stories/小海豚/c2/",
+          "path": "stories/小海豚/c2.md"
+        },
+        {
+          "title": "7月25日 晴",
+          "url": "/stories/小海豚/c3/",
+          "path": "stories/小海豚/c3.md"
+        },
+        {
+          "title": "8月22日 多云转晴",
+          "url": "/stories/小海豚/c4/",
+          "path": "stories/小海豚/c4.md"
+        },
+        {
+          "title": "9月20日 台风",
+          "url": "/stories/小海豚/c5/",
+          "path": "stories/小海豚/c5.md"
+        },
+        {
+          "title": "10月2日 晴",
+          "url": "/stories/小海豚/c6/",
+          "path": "stories/小海豚/c6.md"
+        },
+        {
+          "title": "12月24日 晴",
+          "url": "/stories/小海豚/c7/",
+          "path": "stories/小海豚/c7.md"
+        },
+        {
+          "title": "2月1日 晴",
+          "url": "/stories/小海豚/c8/",
+          "path": "stories/小海豚/c8.md"
+        }
+      ],
+      "number": 1,
+      "prev": "",
+      "next": "/stories/小海豚/c2/",
+      "parent": null
+    },
+    "stories/小海豚/c2.md": {
+      "title": "今夜，我们不再关心人类",
+      "entry_url": "/posts/今夜我们不再关心人类/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "7月11日 大雨",
+          "url": "/stories/小海豚/c1/",
+          "path": "stories/小海豚/c1.md"
+        },
+        {
+          "title": "7月12日 晴",
+          "url": "/stories/小海豚/c2/",
+          "path": "stories/小海豚/c2.md"
+        },
+        {
+          "title": "7月25日 晴",
+          "url": "/stories/小海豚/c3/",
+          "path": "stories/小海豚/c3.md"
+        },
+        {
+          "title": "8月22日 多云转晴",
+          "url": "/stories/小海豚/c4/",
+          "path": "stories/小海豚/c4.md"
+        },
+        {
+          "title": "9月20日 台风",
+          "url": "/stories/小海豚/c5/",
+          "path": "stories/小海豚/c5.md"
+        },
+        {
+          "title": "10月2日 晴",
+          "url": "/stories/小海豚/c6/",
+          "path": "stories/小海豚/c6.md"
+        },
+        {
+          "title": "12月24日 晴",
+          "url": "/stories/小海豚/c7/",
+          "path": "stories/小海豚/c7.md"
+        },
+        {
+          "title": "2月1日 晴",
+          "url": "/stories/小海豚/c8/",
+          "path": "stories/小海豚/c8.md"
+        }
+      ],
+      "number": 2,
+      "prev": "/stories/小海豚/c1/",
+      "next": "/stories/小海豚/c3/",
+      "parent": null
+    },
+    "stories/小海豚/c3.md": {
+      "title": "今夜，我们不再关心人类",
+      "entry_url": "/posts/今夜我们不再关心人类/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "7月11日 大雨",
+          "url": "/stories/小海豚/c1/",
+          "path": "stories/小海豚/c1.md"
+        },
+        {
+          "title": "7月12日 晴",
+          "url": "/stories/小海豚/c2/",
+          "path": "stories/小海豚/c2.md"
+        },
+        {
+          "title": "7月25日 晴",
+          "url": "/stories/小海豚/c3/",
+          "path": "stories/小海豚/c3.md"
+        },
+        {
+          "title": "8月22日 多云转晴",
+          "url": "/stories/小海豚/c4/",
+          "path": "stories/小海豚/c4.md"
+        },
+        {
+          "title": "9月20日 台风",
+          "url": "/stories/小海豚/c5/",
+          "path": "stories/小海豚/c5.md"
+        },
+        {
+          "title": "10月2日 晴",
+          "url": "/stories/小海豚/c6/",
+          "path": "stories/小海豚/c6.md"
+        },
+        {
+          "title": "12月24日 晴",
+          "url": "/stories/小海豚/c7/",
+          "path": "stories/小海豚/c7.md"
+        },
+        {
+          "title": "2月1日 晴",
+          "url": "/stories/小海豚/c8/",
+          "path": "stories/小海豚/c8.md"
+        }
+      ],
+      "number": 3,
+      "prev": "/stories/小海豚/c2/",
+      "next": "/stories/小海豚/c4/",
+      "parent": null
+    },
+    "stories/小海豚/c4.md": {
+      "title": "今夜，我们不再关心人类",
+      "entry_url": "/posts/今夜我们不再关心人类/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "7月11日 大雨",
+          "url": "/stories/小海豚/c1/",
+          "path": "stories/小海豚/c1.md"
+        },
+        {
+          "title": "7月12日 晴",
+          "url": "/stories/小海豚/c2/",
+          "path": "stories/小海豚/c2.md"
+        },
+        {
+          "title": "7月25日 晴",
+          "url": "/stories/小海豚/c3/",
+          "path": "stories/小海豚/c3.md"
+        },
+        {
+          "title": "8月22日 多云转晴",
+          "url": "/stories/小海豚/c4/",
+          "path": "stories/小海豚/c4.md"
+        },
+        {
+          "title": "9月20日 台风",
+          "url": "/stories/小海豚/c5/",
+          "path": "stories/小海豚/c5.md"
+        },
+        {
+          "title": "10月2日 晴",
+          "url": "/stories/小海豚/c6/",
+          "path": "stories/小海豚/c6.md"
+        },
+        {
+          "title": "12月24日 晴",
+          "url": "/stories/小海豚/c7/",
+          "path": "stories/小海豚/c7.md"
+        },
+        {
+          "title": "2月1日 晴",
+          "url": "/stories/小海豚/c8/",
+          "path": "stories/小海豚/c8.md"
+        }
+      ],
+      "number": 4,
+      "prev": "/stories/小海豚/c3/",
+      "next": "/stories/小海豚/c5/",
+      "parent": null
+    },
+    "stories/小海豚/c5.md": {
+      "title": "今夜，我们不再关心人类",
+      "entry_url": "/posts/今夜我们不再关心人类/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "7月11日 大雨",
+          "url": "/stories/小海豚/c1/",
+          "path": "stories/小海豚/c1.md"
+        },
+        {
+          "title": "7月12日 晴",
+          "url": "/stories/小海豚/c2/",
+          "path": "stories/小海豚/c2.md"
+        },
+        {
+          "title": "7月25日 晴",
+          "url": "/stories/小海豚/c3/",
+          "path": "stories/小海豚/c3.md"
+        },
+        {
+          "title": "8月22日 多云转晴",
+          "url": "/stories/小海豚/c4/",
+          "path": "stories/小海豚/c4.md"
+        },
+        {
+          "title": "9月20日 台风",
+          "url": "/stories/小海豚/c5/",
+          "path": "stories/小海豚/c5.md"
+        },
+        {
+          "title": "10月2日 晴",
+          "url": "/stories/小海豚/c6/",
+          "path": "stories/小海豚/c6.md"
+        },
+        {
+          "title": "12月24日 晴",
+          "url": "/stories/小海豚/c7/",
+          "path": "stories/小海豚/c7.md"
+        },
+        {
+          "title": "2月1日 晴",
+          "url": "/stories/小海豚/c8/",
+          "path": "stories/小海豚/c8.md"
+        }
+      ],
+      "number": 5,
+      "prev": "/stories/小海豚/c4/",
+      "next": "/stories/小海豚/c6/",
+      "parent": null
+    },
+    "stories/小海豚/c6.md": {
+      "title": "今夜，我们不再关心人类",
+      "entry_url": "/posts/今夜我们不再关心人类/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "7月11日 大雨",
+          "url": "/stories/小海豚/c1/",
+          "path": "stories/小海豚/c1.md"
+        },
+        {
+          "title": "7月12日 晴",
+          "url": "/stories/小海豚/c2/",
+          "path": "stories/小海豚/c2.md"
+        },
+        {
+          "title": "7月25日 晴",
+          "url": "/stories/小海豚/c3/",
+          "path": "stories/小海豚/c3.md"
+        },
+        {
+          "title": "8月22日 多云转晴",
+          "url": "/stories/小海豚/c4/",
+          "path": "stories/小海豚/c4.md"
+        },
+        {
+          "title": "9月20日 台风",
+          "url": "/stories/小海豚/c5/",
+          "path": "stories/小海豚/c5.md"
+        },
+        {
+          "title": "10月2日 晴",
+          "url": "/stories/小海豚/c6/",
+          "path": "stories/小海豚/c6.md"
+        },
+        {
+          "title": "12月24日 晴",
+          "url": "/stories/小海豚/c7/",
+          "path": "stories/小海豚/c7.md"
+        },
+        {
+          "title": "2月1日 晴",
+          "url": "/stories/小海豚/c8/",
+          "path": "stories/小海豚/c8.md"
+        }
+      ],
+      "number": 6,
+      "prev": "/stories/小海豚/c5/",
+      "next": "/stories/小海豚/c7/",
+      "parent": null
+    },
+    "stories/小海豚/c7.md": {
+      "title": "今夜，我们不再关心人类",
+      "entry_url": "/posts/今夜我们不再关心人类/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "7月11日 大雨",
+          "url": "/stories/小海豚/c1/",
+          "path": "stories/小海豚/c1.md"
+        },
+        {
+          "title": "7月12日 晴",
+          "url": "/stories/小海豚/c2/",
+          "path": "stories/小海豚/c2.md"
+        },
+        {
+          "title": "7月25日 晴",
+          "url": "/stories/小海豚/c3/",
+          "path": "stories/小海豚/c3.md"
+        },
+        {
+          "title": "8月22日 多云转晴",
+          "url": "/stories/小海豚/c4/",
+          "path": "stories/小海豚/c4.md"
+        },
+        {
+          "title": "9月20日 台风",
+          "url": "/stories/小海豚/c5/",
+          "path": "stories/小海豚/c5.md"
+        },
+        {
+          "title": "10月2日 晴",
+          "url": "/stories/小海豚/c6/",
+          "path": "stories/小海豚/c6.md"
+        },
+        {
+          "title": "12月24日 晴",
+          "url": "/stories/小海豚/c7/",
+          "path": "stories/小海豚/c7.md"
+        },
+        {
+          "title": "2月1日 晴",
+          "url": "/stories/小海豚/c8/",
+          "path": "stories/小海豚/c8.md"
+        }
+      ],
+      "number": 7,
+      "prev": "/stories/小海豚/c6/",
+      "next": "/stories/小海豚/c8/",
+      "parent": null
+    },
+    "stories/小海豚/c8.md": {
+      "title": "今夜，我们不再关心人类",
+      "entry_url": "/posts/今夜我们不再关心人类/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "7月11日 大雨",
+          "url": "/stories/小海豚/c1/",
+          "path": "stories/小海豚/c1.md"
+        },
+        {
+          "title": "7月12日 晴",
+          "url": "/stories/小海豚/c2/",
+          "path": "stories/小海豚/c2.md"
+        },
+        {
+          "title": "7月25日 晴",
+          "url": "/stories/小海豚/c3/",
+          "path": "stories/小海豚/c3.md"
+        },
+        {
+          "title": "8月22日 多云转晴",
+          "url": "/stories/小海豚/c4/",
+          "path": "stories/小海豚/c4.md"
+        },
+        {
+          "title": "9月20日 台风",
+          "url": "/stories/小海豚/c5/",
+          "path": "stories/小海豚/c5.md"
+        },
+        {
+          "title": "10月2日 晴",
+          "url": "/stories/小海豚/c6/",
+          "path": "stories/小海豚/c6.md"
+        },
+        {
+          "title": "12月24日 晴",
+          "url": "/stories/小海豚/c7/",
+          "path": "stories/小海豚/c7.md"
+        },
+        {
+          "title": "2月1日 晴",
+          "url": "/stories/小海豚/c8/",
+          "path": "stories/小海豚/c8.md"
+        }
+      ],
+      "number": 8,
+      "prev": "/stories/小海豚/c7/",
+      "next": "",
+      "parent": null
+    },
+    "works/anti-evolution.md": {
+      "title": "反进化",
+      "entry_url": "/works/anti-evolution/",
+      "is_entry": true,
+      "chapters": [
+        {
+          "title": "颐和园",
+          "url": "/posts/颐和园/",
+          "path": "posts/颐和园.md"
+        },
+        {
+          "title": "海南的雪",
+          "url": "/posts/海南的雪/",
+          "path": "posts/海南的雪.md"
+        },
+        {
+          "title": "天国",
+          "url": "/posts/天国/",
+          "path": "posts/天国.md"
+        }
+      ],
+      "number": 0,
+      "prev": "",
+      "next": "/posts/颐和园/",
+      "parent": null
+    },
+    "posts/颐和园.md": {
+      "title": "反进化",
+      "entry_url": "/works/anti-evolution/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "颐和园",
+          "url": "/posts/颐和园/",
+          "path": "posts/颐和园.md"
+        },
+        {
+          "title": "海南的雪",
+          "url": "/posts/海南的雪/",
+          "path": "posts/海南的雪.md"
+        },
+        {
+          "title": "天国",
+          "url": "/posts/天国/",
+          "path": "posts/天国.md"
+        }
+      ],
+      "number": 1,
+      "prev": "",
+      "next": "/posts/海南的雪/",
+      "parent": null
+    },
+    "posts/海南的雪.md": {
+      "title": "海南的雪",
+      "entry_url": "/posts/海南的雪/",
+      "is_entry": true,
+      "chapters": [
+        {
+          "title": "沸腾",
+          "url": "/stories/海南的雪/沸腾/",
+          "path": "stories/海南的雪/沸腾.md"
+        },
+        {
+          "title": "蒸发",
+          "url": "/stories/海南的雪/蒸发/",
+          "path": "stories/海南的雪/蒸发.md"
+        },
+        {
+          "title": "低温火傷",
+          "url": "/stories/海南的雪/低温火傷/",
+          "path": "stories/海南的雪/低温火傷.md"
+        },
+        {
+          "title": "蜡烛",
+          "url": "/stories/海南的雪/蜡烛/",
+          "path": "stories/海南的雪/蜡烛.md"
+        },
+        {
+          "title": "火山",
+          "url": "/stories/海南的雪/火山/",
+          "path": "stories/海南的雪/火山.md"
+        },
+        {
+          "title": "反高潮",
+          "url": "/stories/海南的雪/反高潮/",
+          "path": "stories/海南的雪/反高潮.md"
+        },
+        {
+          "title": "跳海",
+          "url": "/stories/海南的雪/跳海/",
+          "path": "stories/海南的雪/跳海.md"
+        }
+      ],
+      "number": 0,
+      "prev": "",
+      "next": "/stories/海南的雪/沸腾/",
+      "parent": {
+        "title": "反进化",
+        "url": "/works/anti-evolution/",
+        "path": "works/anti-evolution.md"
+      }
+    },
+    "stories/海南的雪/沸腾.md": {
+      "title": "海南的雪",
+      "entry_url": "/posts/海南的雪/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "沸腾",
+          "url": "/stories/海南的雪/沸腾/",
+          "path": "stories/海南的雪/沸腾.md"
+        },
+        {
+          "title": "蒸发",
+          "url": "/stories/海南的雪/蒸发/",
+          "path": "stories/海南的雪/蒸发.md"
+        },
+        {
+          "title": "低温火傷",
+          "url": "/stories/海南的雪/低温火傷/",
+          "path": "stories/海南的雪/低温火傷.md"
+        },
+        {
+          "title": "蜡烛",
+          "url": "/stories/海南的雪/蜡烛/",
+          "path": "stories/海南的雪/蜡烛.md"
+        },
+        {
+          "title": "火山",
+          "url": "/stories/海南的雪/火山/",
+          "path": "stories/海南的雪/火山.md"
+        },
+        {
+          "title": "反高潮",
+          "url": "/stories/海南的雪/反高潮/",
+          "path": "stories/海南的雪/反高潮.md"
+        },
+        {
+          "title": "跳海",
+          "url": "/stories/海南的雪/跳海/",
+          "path": "stories/海南的雪/跳海.md"
+        }
+      ],
+      "number": 1,
+      "prev": "",
+      "next": "/stories/海南的雪/蒸发/",
+      "parent": {
+        "title": "反进化",
+        "url": "/works/anti-evolution/",
+        "path": "works/anti-evolution.md"
+      }
+    },
+    "stories/海南的雪/蒸发.md": {
+      "title": "海南的雪",
+      "entry_url": "/posts/海南的雪/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "沸腾",
+          "url": "/stories/海南的雪/沸腾/",
+          "path": "stories/海南的雪/沸腾.md"
+        },
+        {
+          "title": "蒸发",
+          "url": "/stories/海南的雪/蒸发/",
+          "path": "stories/海南的雪/蒸发.md"
+        },
+        {
+          "title": "低温火傷",
+          "url": "/stories/海南的雪/低温火傷/",
+          "path": "stories/海南的雪/低温火傷.md"
+        },
+        {
+          "title": "蜡烛",
+          "url": "/stories/海南的雪/蜡烛/",
+          "path": "stories/海南的雪/蜡烛.md"
+        },
+        {
+          "title": "火山",
+          "url": "/stories/海南的雪/火山/",
+          "path": "stories/海南的雪/火山.md"
+        },
+        {
+          "title": "反高潮",
+          "url": "/stories/海南的雪/反高潮/",
+          "path": "stories/海南的雪/反高潮.md"
+        },
+        {
+          "title": "跳海",
+          "url": "/stories/海南的雪/跳海/",
+          "path": "stories/海南的雪/跳海.md"
+        }
+      ],
+      "number": 2,
+      "prev": "/stories/海南的雪/沸腾/",
+      "next": "/stories/海南的雪/低温火傷/",
+      "parent": {
+        "title": "反进化",
+        "url": "/works/anti-evolution/",
+        "path": "works/anti-evolution.md"
+      }
+    },
+    "stories/海南的雪/低温火傷.md": {
+      "title": "海南的雪",
+      "entry_url": "/posts/海南的雪/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "沸腾",
+          "url": "/stories/海南的雪/沸腾/",
+          "path": "stories/海南的雪/沸腾.md"
+        },
+        {
+          "title": "蒸发",
+          "url": "/stories/海南的雪/蒸发/",
+          "path": "stories/海南的雪/蒸发.md"
+        },
+        {
+          "title": "低温火傷",
+          "url": "/stories/海南的雪/低温火傷/",
+          "path": "stories/海南的雪/低温火傷.md"
+        },
+        {
+          "title": "蜡烛",
+          "url": "/stories/海南的雪/蜡烛/",
+          "path": "stories/海南的雪/蜡烛.md"
+        },
+        {
+          "title": "火山",
+          "url": "/stories/海南的雪/火山/",
+          "path": "stories/海南的雪/火山.md"
+        },
+        {
+          "title": "反高潮",
+          "url": "/stories/海南的雪/反高潮/",
+          "path": "stories/海南的雪/反高潮.md"
+        },
+        {
+          "title": "跳海",
+          "url": "/stories/海南的雪/跳海/",
+          "path": "stories/海南的雪/跳海.md"
+        }
+      ],
+      "number": 3,
+      "prev": "/stories/海南的雪/蒸发/",
+      "next": "/stories/海南的雪/蜡烛/",
+      "parent": {
+        "title": "反进化",
+        "url": "/works/anti-evolution/",
+        "path": "works/anti-evolution.md"
+      }
+    },
+    "stories/海南的雪/蜡烛.md": {
+      "title": "海南的雪",
+      "entry_url": "/posts/海南的雪/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "沸腾",
+          "url": "/stories/海南的雪/沸腾/",
+          "path": "stories/海南的雪/沸腾.md"
+        },
+        {
+          "title": "蒸发",
+          "url": "/stories/海南的雪/蒸发/",
+          "path": "stories/海南的雪/蒸发.md"
+        },
+        {
+          "title": "低温火傷",
+          "url": "/stories/海南的雪/低温火傷/",
+          "path": "stories/海南的雪/低温火傷.md"
+        },
+        {
+          "title": "蜡烛",
+          "url": "/stories/海南的雪/蜡烛/",
+          "path": "stories/海南的雪/蜡烛.md"
+        },
+        {
+          "title": "火山",
+          "url": "/stories/海南的雪/火山/",
+          "path": "stories/海南的雪/火山.md"
+        },
+        {
+          "title": "反高潮",
+          "url": "/stories/海南的雪/反高潮/",
+          "path": "stories/海南的雪/反高潮.md"
+        },
+        {
+          "title": "跳海",
+          "url": "/stories/海南的雪/跳海/",
+          "path": "stories/海南的雪/跳海.md"
+        }
+      ],
+      "number": 4,
+      "prev": "/stories/海南的雪/低温火傷/",
+      "next": "/stories/海南的雪/火山/",
+      "parent": {
+        "title": "反进化",
+        "url": "/works/anti-evolution/",
+        "path": "works/anti-evolution.md"
+      }
+    },
+    "stories/海南的雪/火山.md": {
+      "title": "海南的雪",
+      "entry_url": "/posts/海南的雪/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "沸腾",
+          "url": "/stories/海南的雪/沸腾/",
+          "path": "stories/海南的雪/沸腾.md"
+        },
+        {
+          "title": "蒸发",
+          "url": "/stories/海南的雪/蒸发/",
+          "path": "stories/海南的雪/蒸发.md"
+        },
+        {
+          "title": "低温火傷",
+          "url": "/stories/海南的雪/低温火傷/",
+          "path": "stories/海南的雪/低温火傷.md"
+        },
+        {
+          "title": "蜡烛",
+          "url": "/stories/海南的雪/蜡烛/",
+          "path": "stories/海南的雪/蜡烛.md"
+        },
+        {
+          "title": "火山",
+          "url": "/stories/海南的雪/火山/",
+          "path": "stories/海南的雪/火山.md"
+        },
+        {
+          "title": "反高潮",
+          "url": "/stories/海南的雪/反高潮/",
+          "path": "stories/海南的雪/反高潮.md"
+        },
+        {
+          "title": "跳海",
+          "url": "/stories/海南的雪/跳海/",
+          "path": "stories/海南的雪/跳海.md"
+        }
+      ],
+      "number": 5,
+      "prev": "/stories/海南的雪/蜡烛/",
+      "next": "/stories/海南的雪/反高潮/",
+      "parent": {
+        "title": "反进化",
+        "url": "/works/anti-evolution/",
+        "path": "works/anti-evolution.md"
+      }
+    },
+    "stories/海南的雪/反高潮.md": {
+      "title": "海南的雪",
+      "entry_url": "/posts/海南的雪/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "沸腾",
+          "url": "/stories/海南的雪/沸腾/",
+          "path": "stories/海南的雪/沸腾.md"
+        },
+        {
+          "title": "蒸发",
+          "url": "/stories/海南的雪/蒸发/",
+          "path": "stories/海南的雪/蒸发.md"
+        },
+        {
+          "title": "低温火傷",
+          "url": "/stories/海南的雪/低温火傷/",
+          "path": "stories/海南的雪/低温火傷.md"
+        },
+        {
+          "title": "蜡烛",
+          "url": "/stories/海南的雪/蜡烛/",
+          "path": "stories/海南的雪/蜡烛.md"
+        },
+        {
+          "title": "火山",
+          "url": "/stories/海南的雪/火山/",
+          "path": "stories/海南的雪/火山.md"
+        },
+        {
+          "title": "反高潮",
+          "url": "/stories/海南的雪/反高潮/",
+          "path": "stories/海南的雪/反高潮.md"
+        },
+        {
+          "title": "跳海",
+          "url": "/stories/海南的雪/跳海/",
+          "path": "stories/海南的雪/跳海.md"
+        }
+      ],
+      "number": 6,
+      "prev": "/stories/海南的雪/火山/",
+      "next": "/stories/海南的雪/跳海/",
+      "parent": {
+        "title": "反进化",
+        "url": "/works/anti-evolution/",
+        "path": "works/anti-evolution.md"
+      }
+    },
+    "stories/海南的雪/跳海.md": {
+      "title": "海南的雪",
+      "entry_url": "/posts/海南的雪/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "沸腾",
+          "url": "/stories/海南的雪/沸腾/",
+          "path": "stories/海南的雪/沸腾.md"
+        },
+        {
+          "title": "蒸发",
+          "url": "/stories/海南的雪/蒸发/",
+          "path": "stories/海南的雪/蒸发.md"
+        },
+        {
+          "title": "低温火傷",
+          "url": "/stories/海南的雪/低温火傷/",
+          "path": "stories/海南的雪/低温火傷.md"
+        },
+        {
+          "title": "蜡烛",
+          "url": "/stories/海南的雪/蜡烛/",
+          "path": "stories/海南的雪/蜡烛.md"
+        },
+        {
+          "title": "火山",
+          "url": "/stories/海南的雪/火山/",
+          "path": "stories/海南的雪/火山.md"
+        },
+        {
+          "title": "反高潮",
+          "url": "/stories/海南的雪/反高潮/",
+          "path": "stories/海南的雪/反高潮.md"
+        },
+        {
+          "title": "跳海",
+          "url": "/stories/海南的雪/跳海/",
+          "path": "stories/海南的雪/跳海.md"
+        }
+      ],
+      "number": 7,
+      "prev": "/stories/海南的雪/反高潮/",
+      "next": "",
+      "parent": {
+        "title": "反进化",
+        "url": "/works/anti-evolution/",
+        "path": "works/anti-evolution.md"
+      }
+    },
+    "posts/天国.md": {
+      "title": "天国",
+      "entry_url": "/posts/天国/",
+      "is_entry": true,
+      "chapters": [
+        {
+          "title": "爱神射出了第一箭",
+          "url": "/stories/天国/爱神射出了第一箭/",
+          "path": "stories/天国/爱神射出了第一箭.md"
+        },
+        {
+          "title": "逃不过爱的陋习",
+          "url": "/stories/天国/逃不过爱的陋习/",
+          "path": "stories/天国/逃不过爱的陋习.md"
+        },
+        {
+          "title": "热烈折射到第几面",
+          "url": "/stories/天国/热烈折射到第几面/",
+          "path": "stories/天国/热烈折射到第几面.md"
+        },
+        {
+          "title": "想问却找不到身份",
+          "url": "/stories/天国/想问却找不到身份/",
+          "path": "stories/天国/想问却找不到身份.md"
+        },
+        {
+          "title": "爱人也有锐利的箭",
+          "url": "/stories/天国/爱人也有锐利的箭/",
+          "path": "stories/天国/爱人也有锐利的箭.md"
+        }
+      ],
+      "number": 0,
+      "prev": "",
+      "next": "/stories/天国/爱神射出了第一箭/",
+      "parent": {
+        "title": "反进化",
+        "url": "/works/anti-evolution/",
+        "path": "works/anti-evolution.md"
+      }
+    },
+    "stories/天国/爱神射出了第一箭.md": {
+      "title": "天国",
+      "entry_url": "/posts/天国/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "爱神射出了第一箭",
+          "url": "/stories/天国/爱神射出了第一箭/",
+          "path": "stories/天国/爱神射出了第一箭.md"
+        },
+        {
+          "title": "逃不过爱的陋习",
+          "url": "/stories/天国/逃不过爱的陋习/",
+          "path": "stories/天国/逃不过爱的陋习.md"
+        },
+        {
+          "title": "热烈折射到第几面",
+          "url": "/stories/天国/热烈折射到第几面/",
+          "path": "stories/天国/热烈折射到第几面.md"
+        },
+        {
+          "title": "想问却找不到身份",
+          "url": "/stories/天国/想问却找不到身份/",
+          "path": "stories/天国/想问却找不到身份.md"
+        },
+        {
+          "title": "爱人也有锐利的箭",
+          "url": "/stories/天国/爱人也有锐利的箭/",
+          "path": "stories/天国/爱人也有锐利的箭.md"
+        }
+      ],
+      "number": 1,
+      "prev": "",
+      "next": "/stories/天国/逃不过爱的陋习/",
+      "parent": {
+        "title": "反进化",
+        "url": "/works/anti-evolution/",
+        "path": "works/anti-evolution.md"
+      }
+    },
+    "stories/天国/逃不过爱的陋习.md": {
+      "title": "天国",
+      "entry_url": "/posts/天国/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "爱神射出了第一箭",
+          "url": "/stories/天国/爱神射出了第一箭/",
+          "path": "stories/天国/爱神射出了第一箭.md"
+        },
+        {
+          "title": "逃不过爱的陋习",
+          "url": "/stories/天国/逃不过爱的陋习/",
+          "path": "stories/天国/逃不过爱的陋习.md"
+        },
+        {
+          "title": "热烈折射到第几面",
+          "url": "/stories/天国/热烈折射到第几面/",
+          "path": "stories/天国/热烈折射到第几面.md"
+        },
+        {
+          "title": "想问却找不到身份",
+          "url": "/stories/天国/想问却找不到身份/",
+          "path": "stories/天国/想问却找不到身份.md"
+        },
+        {
+          "title": "爱人也有锐利的箭",
+          "url": "/stories/天国/爱人也有锐利的箭/",
+          "path": "stories/天国/爱人也有锐利的箭.md"
+        }
+      ],
+      "number": 2,
+      "prev": "/stories/天国/爱神射出了第一箭/",
+      "next": "/stories/天国/热烈折射到第几面/",
+      "parent": {
+        "title": "反进化",
+        "url": "/works/anti-evolution/",
+        "path": "works/anti-evolution.md"
+      }
+    },
+    "stories/天国/热烈折射到第几面.md": {
+      "title": "天国",
+      "entry_url": "/posts/天国/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "爱神射出了第一箭",
+          "url": "/stories/天国/爱神射出了第一箭/",
+          "path": "stories/天国/爱神射出了第一箭.md"
+        },
+        {
+          "title": "逃不过爱的陋习",
+          "url": "/stories/天国/逃不过爱的陋习/",
+          "path": "stories/天国/逃不过爱的陋习.md"
+        },
+        {
+          "title": "热烈折射到第几面",
+          "url": "/stories/天国/热烈折射到第几面/",
+          "path": "stories/天国/热烈折射到第几面.md"
+        },
+        {
+          "title": "想问却找不到身份",
+          "url": "/stories/天国/想问却找不到身份/",
+          "path": "stories/天国/想问却找不到身份.md"
+        },
+        {
+          "title": "爱人也有锐利的箭",
+          "url": "/stories/天国/爱人也有锐利的箭/",
+          "path": "stories/天国/爱人也有锐利的箭.md"
+        }
+      ],
+      "number": 3,
+      "prev": "/stories/天国/逃不过爱的陋习/",
+      "next": "/stories/天国/想问却找不到身份/",
+      "parent": {
+        "title": "反进化",
+        "url": "/works/anti-evolution/",
+        "path": "works/anti-evolution.md"
+      }
+    },
+    "stories/天国/想问却找不到身份.md": {
+      "title": "天国",
+      "entry_url": "/posts/天国/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "爱神射出了第一箭",
+          "url": "/stories/天国/爱神射出了第一箭/",
+          "path": "stories/天国/爱神射出了第一箭.md"
+        },
+        {
+          "title": "逃不过爱的陋习",
+          "url": "/stories/天国/逃不过爱的陋习/",
+          "path": "stories/天国/逃不过爱的陋习.md"
+        },
+        {
+          "title": "热烈折射到第几面",
+          "url": "/stories/天国/热烈折射到第几面/",
+          "path": "stories/天国/热烈折射到第几面.md"
+        },
+        {
+          "title": "想问却找不到身份",
+          "url": "/stories/天国/想问却找不到身份/",
+          "path": "stories/天国/想问却找不到身份.md"
+        },
+        {
+          "title": "爱人也有锐利的箭",
+          "url": "/stories/天国/爱人也有锐利的箭/",
+          "path": "stories/天国/爱人也有锐利的箭.md"
+        }
+      ],
+      "number": 4,
+      "prev": "/stories/天国/热烈折射到第几面/",
+      "next": "/stories/天国/爱人也有锐利的箭/",
+      "parent": {
+        "title": "反进化",
+        "url": "/works/anti-evolution/",
+        "path": "works/anti-evolution.md"
+      }
+    },
+    "stories/天国/爱人也有锐利的箭.md": {
+      "title": "天国",
+      "entry_url": "/posts/天国/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "爱神射出了第一箭",
+          "url": "/stories/天国/爱神射出了第一箭/",
+          "path": "stories/天国/爱神射出了第一箭.md"
+        },
+        {
+          "title": "逃不过爱的陋习",
+          "url": "/stories/天国/逃不过爱的陋习/",
+          "path": "stories/天国/逃不过爱的陋习.md"
+        },
+        {
+          "title": "热烈折射到第几面",
+          "url": "/stories/天国/热烈折射到第几面/",
+          "path": "stories/天国/热烈折射到第几面.md"
+        },
+        {
+          "title": "想问却找不到身份",
+          "url": "/stories/天国/想问却找不到身份/",
+          "path": "stories/天国/想问却找不到身份.md"
+        },
+        {
+          "title": "爱人也有锐利的箭",
+          "url": "/stories/天国/爱人也有锐利的箭/",
+          "path": "stories/天国/爱人也有锐利的箭.md"
+        }
+      ],
+      "number": 5,
+      "prev": "/stories/天国/想问却找不到身份/",
+      "next": "",
+      "parent": {
+        "title": "反进化",
+        "url": "/works/anti-evolution/",
+        "path": "works/anti-evolution.md"
+      }
+    },
+    "posts/绿洲.md": {
+      "title": "绿洲",
+      "entry_url": "/posts/绿洲/",
+      "is_entry": true,
+      "chapters": [
+        {
+          "title": "火鸟",
+          "url": "/stories/绿洲/火鸟/",
+          "path": "stories/绿洲/火鸟.md"
+        },
+        {
+          "title": "火星",
+          "url": "/stories/绿洲/火星/",
+          "path": "stories/绿洲/火星.md"
+        },
+        {
+          "title": "火舌",
+          "url": "/stories/绿洲/火舌/",
+          "path": "stories/绿洲/火舌.md"
+        },
+        {
+          "title": "火海",
+          "url": "/stories/绿洲/火海/",
+          "path": "stories/绿洲/火海.md"
+        },
+        {
+          "title": "火场",
+          "url": "/stories/绿洲/火场/",
+          "path": "stories/绿洲/火场.md"
+        },
+        {
+          "title": "火种",
+          "url": "/stories/绿洲/火种/",
+          "path": "stories/绿洲/火种.md"
+        },
+        {
+          "title": "火神",
+          "url": "/stories/绿洲/火神/",
+          "path": "stories/绿洲/火神.md"
+        },
+        {
+          "title": "火把",
+          "url": "/stories/绿洲/火把/",
+          "path": "stories/绿洲/火把.md"
+        }
+      ],
+      "number": 0,
+      "prev": "",
+      "next": "/stories/绿洲/火鸟/",
+      "parent": null
+    },
+    "stories/绿洲/火鸟.md": {
+      "title": "绿洲",
+      "entry_url": "/posts/绿洲/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "火鸟",
+          "url": "/stories/绿洲/火鸟/",
+          "path": "stories/绿洲/火鸟.md"
+        },
+        {
+          "title": "火星",
+          "url": "/stories/绿洲/火星/",
+          "path": "stories/绿洲/火星.md"
+        },
+        {
+          "title": "火舌",
+          "url": "/stories/绿洲/火舌/",
+          "path": "stories/绿洲/火舌.md"
+        },
+        {
+          "title": "火海",
+          "url": "/stories/绿洲/火海/",
+          "path": "stories/绿洲/火海.md"
+        },
+        {
+          "title": "火场",
+          "url": "/stories/绿洲/火场/",
+          "path": "stories/绿洲/火场.md"
+        },
+        {
+          "title": "火种",
+          "url": "/stories/绿洲/火种/",
+          "path": "stories/绿洲/火种.md"
+        },
+        {
+          "title": "火神",
+          "url": "/stories/绿洲/火神/",
+          "path": "stories/绿洲/火神.md"
+        },
+        {
+          "title": "火把",
+          "url": "/stories/绿洲/火把/",
+          "path": "stories/绿洲/火把.md"
+        }
+      ],
+      "number": 1,
+      "prev": "",
+      "next": "/stories/绿洲/火星/",
+      "parent": null
+    },
+    "stories/绿洲/火星.md": {
+      "title": "绿洲",
+      "entry_url": "/posts/绿洲/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "火鸟",
+          "url": "/stories/绿洲/火鸟/",
+          "path": "stories/绿洲/火鸟.md"
+        },
+        {
+          "title": "火星",
+          "url": "/stories/绿洲/火星/",
+          "path": "stories/绿洲/火星.md"
+        },
+        {
+          "title": "火舌",
+          "url": "/stories/绿洲/火舌/",
+          "path": "stories/绿洲/火舌.md"
+        },
+        {
+          "title": "火海",
+          "url": "/stories/绿洲/火海/",
+          "path": "stories/绿洲/火海.md"
+        },
+        {
+          "title": "火场",
+          "url": "/stories/绿洲/火场/",
+          "path": "stories/绿洲/火场.md"
+        },
+        {
+          "title": "火种",
+          "url": "/stories/绿洲/火种/",
+          "path": "stories/绿洲/火种.md"
+        },
+        {
+          "title": "火神",
+          "url": "/stories/绿洲/火神/",
+          "path": "stories/绿洲/火神.md"
+        },
+        {
+          "title": "火把",
+          "url": "/stories/绿洲/火把/",
+          "path": "stories/绿洲/火把.md"
+        }
+      ],
+      "number": 2,
+      "prev": "/stories/绿洲/火鸟/",
+      "next": "/stories/绿洲/火舌/",
+      "parent": null
+    },
+    "stories/绿洲/火舌.md": {
+      "title": "绿洲",
+      "entry_url": "/posts/绿洲/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "火鸟",
+          "url": "/stories/绿洲/火鸟/",
+          "path": "stories/绿洲/火鸟.md"
+        },
+        {
+          "title": "火星",
+          "url": "/stories/绿洲/火星/",
+          "path": "stories/绿洲/火星.md"
+        },
+        {
+          "title": "火舌",
+          "url": "/stories/绿洲/火舌/",
+          "path": "stories/绿洲/火舌.md"
+        },
+        {
+          "title": "火海",
+          "url": "/stories/绿洲/火海/",
+          "path": "stories/绿洲/火海.md"
+        },
+        {
+          "title": "火场",
+          "url": "/stories/绿洲/火场/",
+          "path": "stories/绿洲/火场.md"
+        },
+        {
+          "title": "火种",
+          "url": "/stories/绿洲/火种/",
+          "path": "stories/绿洲/火种.md"
+        },
+        {
+          "title": "火神",
+          "url": "/stories/绿洲/火神/",
+          "path": "stories/绿洲/火神.md"
+        },
+        {
+          "title": "火把",
+          "url": "/stories/绿洲/火把/",
+          "path": "stories/绿洲/火把.md"
+        }
+      ],
+      "number": 3,
+      "prev": "/stories/绿洲/火星/",
+      "next": "/stories/绿洲/火海/",
+      "parent": null
+    },
+    "stories/绿洲/火海.md": {
+      "title": "绿洲",
+      "entry_url": "/posts/绿洲/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "火鸟",
+          "url": "/stories/绿洲/火鸟/",
+          "path": "stories/绿洲/火鸟.md"
+        },
+        {
+          "title": "火星",
+          "url": "/stories/绿洲/火星/",
+          "path": "stories/绿洲/火星.md"
+        },
+        {
+          "title": "火舌",
+          "url": "/stories/绿洲/火舌/",
+          "path": "stories/绿洲/火舌.md"
+        },
+        {
+          "title": "火海",
+          "url": "/stories/绿洲/火海/",
+          "path": "stories/绿洲/火海.md"
+        },
+        {
+          "title": "火场",
+          "url": "/stories/绿洲/火场/",
+          "path": "stories/绿洲/火场.md"
+        },
+        {
+          "title": "火种",
+          "url": "/stories/绿洲/火种/",
+          "path": "stories/绿洲/火种.md"
+        },
+        {
+          "title": "火神",
+          "url": "/stories/绿洲/火神/",
+          "path": "stories/绿洲/火神.md"
+        },
+        {
+          "title": "火把",
+          "url": "/stories/绿洲/火把/",
+          "path": "stories/绿洲/火把.md"
+        }
+      ],
+      "number": 4,
+      "prev": "/stories/绿洲/火舌/",
+      "next": "/stories/绿洲/火场/",
+      "parent": null
+    },
+    "stories/绿洲/火场.md": {
+      "title": "绿洲",
+      "entry_url": "/posts/绿洲/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "火鸟",
+          "url": "/stories/绿洲/火鸟/",
+          "path": "stories/绿洲/火鸟.md"
+        },
+        {
+          "title": "火星",
+          "url": "/stories/绿洲/火星/",
+          "path": "stories/绿洲/火星.md"
+        },
+        {
+          "title": "火舌",
+          "url": "/stories/绿洲/火舌/",
+          "path": "stories/绿洲/火舌.md"
+        },
+        {
+          "title": "火海",
+          "url": "/stories/绿洲/火海/",
+          "path": "stories/绿洲/火海.md"
+        },
+        {
+          "title": "火场",
+          "url": "/stories/绿洲/火场/",
+          "path": "stories/绿洲/火场.md"
+        },
+        {
+          "title": "火种",
+          "url": "/stories/绿洲/火种/",
+          "path": "stories/绿洲/火种.md"
+        },
+        {
+          "title": "火神",
+          "url": "/stories/绿洲/火神/",
+          "path": "stories/绿洲/火神.md"
+        },
+        {
+          "title": "火把",
+          "url": "/stories/绿洲/火把/",
+          "path": "stories/绿洲/火把.md"
+        }
+      ],
+      "number": 5,
+      "prev": "/stories/绿洲/火海/",
+      "next": "/stories/绿洲/火种/",
+      "parent": null
+    },
+    "stories/绿洲/火种.md": {
+      "title": "绿洲",
+      "entry_url": "/posts/绿洲/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "火鸟",
+          "url": "/stories/绿洲/火鸟/",
+          "path": "stories/绿洲/火鸟.md"
+        },
+        {
+          "title": "火星",
+          "url": "/stories/绿洲/火星/",
+          "path": "stories/绿洲/火星.md"
+        },
+        {
+          "title": "火舌",
+          "url": "/stories/绿洲/火舌/",
+          "path": "stories/绿洲/火舌.md"
+        },
+        {
+          "title": "火海",
+          "url": "/stories/绿洲/火海/",
+          "path": "stories/绿洲/火海.md"
+        },
+        {
+          "title": "火场",
+          "url": "/stories/绿洲/火场/",
+          "path": "stories/绿洲/火场.md"
+        },
+        {
+          "title": "火种",
+          "url": "/stories/绿洲/火种/",
+          "path": "stories/绿洲/火种.md"
+        },
+        {
+          "title": "火神",
+          "url": "/stories/绿洲/火神/",
+          "path": "stories/绿洲/火神.md"
+        },
+        {
+          "title": "火把",
+          "url": "/stories/绿洲/火把/",
+          "path": "stories/绿洲/火把.md"
+        }
+      ],
+      "number": 6,
+      "prev": "/stories/绿洲/火场/",
+      "next": "/stories/绿洲/火神/",
+      "parent": null
+    },
+    "stories/绿洲/火神.md": {
+      "title": "绿洲",
+      "entry_url": "/posts/绿洲/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "火鸟",
+          "url": "/stories/绿洲/火鸟/",
+          "path": "stories/绿洲/火鸟.md"
+        },
+        {
+          "title": "火星",
+          "url": "/stories/绿洲/火星/",
+          "path": "stories/绿洲/火星.md"
+        },
+        {
+          "title": "火舌",
+          "url": "/stories/绿洲/火舌/",
+          "path": "stories/绿洲/火舌.md"
+        },
+        {
+          "title": "火海",
+          "url": "/stories/绿洲/火海/",
+          "path": "stories/绿洲/火海.md"
+        },
+        {
+          "title": "火场",
+          "url": "/stories/绿洲/火场/",
+          "path": "stories/绿洲/火场.md"
+        },
+        {
+          "title": "火种",
+          "url": "/stories/绿洲/火种/",
+          "path": "stories/绿洲/火种.md"
+        },
+        {
+          "title": "火神",
+          "url": "/stories/绿洲/火神/",
+          "path": "stories/绿洲/火神.md"
+        },
+        {
+          "title": "火把",
+          "url": "/stories/绿洲/火把/",
+          "path": "stories/绿洲/火把.md"
+        }
+      ],
+      "number": 7,
+      "prev": "/stories/绿洲/火种/",
+      "next": "/stories/绿洲/火把/",
+      "parent": null
+    },
+    "stories/绿洲/火把.md": {
+      "title": "绿洲",
+      "entry_url": "/posts/绿洲/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "火鸟",
+          "url": "/stories/绿洲/火鸟/",
+          "path": "stories/绿洲/火鸟.md"
+        },
+        {
+          "title": "火星",
+          "url": "/stories/绿洲/火星/",
+          "path": "stories/绿洲/火星.md"
+        },
+        {
+          "title": "火舌",
+          "url": "/stories/绿洲/火舌/",
+          "path": "stories/绿洲/火舌.md"
+        },
+        {
+          "title": "火海",
+          "url": "/stories/绿洲/火海/",
+          "path": "stories/绿洲/火海.md"
+        },
+        {
+          "title": "火场",
+          "url": "/stories/绿洲/火场/",
+          "path": "stories/绿洲/火场.md"
+        },
+        {
+          "title": "火种",
+          "url": "/stories/绿洲/火种/",
+          "path": "stories/绿洲/火种.md"
+        },
+        {
+          "title": "火神",
+          "url": "/stories/绿洲/火神/",
+          "path": "stories/绿洲/火神.md"
+        },
+        {
+          "title": "火把",
+          "url": "/stories/绿洲/火把/",
+          "path": "stories/绿洲/火把.md"
+        }
+      ],
+      "number": 8,
+      "prev": "/stories/绿洲/火神/",
+      "next": "",
+      "parent": null
+    },
+    "posts/一些次要的时刻.md": {
+      "title": "一些次要的时刻",
+      "entry_url": "/posts/一些次要的时刻/",
+      "is_entry": true,
+      "chapters": [
+        {
+          "title": "江水一直流",
+          "url": "/stories/一些次要的时刻/江水一直流/",
+          "path": "stories/一些次要的时刻/江水一直流.md"
+        },
+        {
+          "title": "我决定降落在这里",
+          "url": "/stories/一些次要的时刻/我决定降落在这里/",
+          "path": "stories/一些次要的时刻/我决定降落在这里.md"
+        },
+        {
+          "title": "我对于死亡的思考如下",
+          "url": "/stories/一些次要的时刻/我对于死亡的思考如下/",
+          "path": "stories/一些次要的时刻/我对于死亡的思考如下.md"
+        },
+        {
+          "title": "常回家看看",
+          "url": "/stories/一些次要的时刻/常回家看看/",
+          "path": "stories/一些次要的时刻/常回家看看.md"
+        },
+        {
+          "title": "如果鱼有时候也做梦",
+          "url": "/stories/一些次要的时刻/如果鱼有时候也做梦/",
+          "path": "stories/一些次要的时刻/如果鱼有时候也做梦.md"
+        },
+        {
+          "title": "没有风的地方",
+          "url": "/stories/一些次要的时刻/没有风的地方/",
+          "path": "stories/一些次要的时刻/没有风的地方.md"
+        }
+      ],
+      "number": 0,
+      "prev": "",
+      "next": "/stories/一些次要的时刻/江水一直流/",
+      "parent": null
+    },
+    "stories/一些次要的时刻/江水一直流.md": {
+      "title": "一些次要的时刻",
+      "entry_url": "/posts/一些次要的时刻/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "江水一直流",
+          "url": "/stories/一些次要的时刻/江水一直流/",
+          "path": "stories/一些次要的时刻/江水一直流.md"
+        },
+        {
+          "title": "我决定降落在这里",
+          "url": "/stories/一些次要的时刻/我决定降落在这里/",
+          "path": "stories/一些次要的时刻/我决定降落在这里.md"
+        },
+        {
+          "title": "我对于死亡的思考如下",
+          "url": "/stories/一些次要的时刻/我对于死亡的思考如下/",
+          "path": "stories/一些次要的时刻/我对于死亡的思考如下.md"
+        },
+        {
+          "title": "常回家看看",
+          "url": "/stories/一些次要的时刻/常回家看看/",
+          "path": "stories/一些次要的时刻/常回家看看.md"
+        },
+        {
+          "title": "如果鱼有时候也做梦",
+          "url": "/stories/一些次要的时刻/如果鱼有时候也做梦/",
+          "path": "stories/一些次要的时刻/如果鱼有时候也做梦.md"
+        },
+        {
+          "title": "没有风的地方",
+          "url": "/stories/一些次要的时刻/没有风的地方/",
+          "path": "stories/一些次要的时刻/没有风的地方.md"
+        }
+      ],
+      "number": 1,
+      "prev": "",
+      "next": "/stories/一些次要的时刻/我决定降落在这里/",
+      "parent": null
+    },
+    "stories/一些次要的时刻/我决定降落在这里.md": {
+      "title": "一些次要的时刻",
+      "entry_url": "/posts/一些次要的时刻/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "江水一直流",
+          "url": "/stories/一些次要的时刻/江水一直流/",
+          "path": "stories/一些次要的时刻/江水一直流.md"
+        },
+        {
+          "title": "我决定降落在这里",
+          "url": "/stories/一些次要的时刻/我决定降落在这里/",
+          "path": "stories/一些次要的时刻/我决定降落在这里.md"
+        },
+        {
+          "title": "我对于死亡的思考如下",
+          "url": "/stories/一些次要的时刻/我对于死亡的思考如下/",
+          "path": "stories/一些次要的时刻/我对于死亡的思考如下.md"
+        },
+        {
+          "title": "常回家看看",
+          "url": "/stories/一些次要的时刻/常回家看看/",
+          "path": "stories/一些次要的时刻/常回家看看.md"
+        },
+        {
+          "title": "如果鱼有时候也做梦",
+          "url": "/stories/一些次要的时刻/如果鱼有时候也做梦/",
+          "path": "stories/一些次要的时刻/如果鱼有时候也做梦.md"
+        },
+        {
+          "title": "没有风的地方",
+          "url": "/stories/一些次要的时刻/没有风的地方/",
+          "path": "stories/一些次要的时刻/没有风的地方.md"
+        }
+      ],
+      "number": 2,
+      "prev": "/stories/一些次要的时刻/江水一直流/",
+      "next": "/stories/一些次要的时刻/我对于死亡的思考如下/",
+      "parent": null
+    },
+    "stories/一些次要的时刻/我对于死亡的思考如下.md": {
+      "title": "一些次要的时刻",
+      "entry_url": "/posts/一些次要的时刻/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "江水一直流",
+          "url": "/stories/一些次要的时刻/江水一直流/",
+          "path": "stories/一些次要的时刻/江水一直流.md"
+        },
+        {
+          "title": "我决定降落在这里",
+          "url": "/stories/一些次要的时刻/我决定降落在这里/",
+          "path": "stories/一些次要的时刻/我决定降落在这里.md"
+        },
+        {
+          "title": "我对于死亡的思考如下",
+          "url": "/stories/一些次要的时刻/我对于死亡的思考如下/",
+          "path": "stories/一些次要的时刻/我对于死亡的思考如下.md"
+        },
+        {
+          "title": "常回家看看",
+          "url": "/stories/一些次要的时刻/常回家看看/",
+          "path": "stories/一些次要的时刻/常回家看看.md"
+        },
+        {
+          "title": "如果鱼有时候也做梦",
+          "url": "/stories/一些次要的时刻/如果鱼有时候也做梦/",
+          "path": "stories/一些次要的时刻/如果鱼有时候也做梦.md"
+        },
+        {
+          "title": "没有风的地方",
+          "url": "/stories/一些次要的时刻/没有风的地方/",
+          "path": "stories/一些次要的时刻/没有风的地方.md"
+        }
+      ],
+      "number": 3,
+      "prev": "/stories/一些次要的时刻/我决定降落在这里/",
+      "next": "/stories/一些次要的时刻/常回家看看/",
+      "parent": null
+    },
+    "stories/一些次要的时刻/常回家看看.md": {
+      "title": "一些次要的时刻",
+      "entry_url": "/posts/一些次要的时刻/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "江水一直流",
+          "url": "/stories/一些次要的时刻/江水一直流/",
+          "path": "stories/一些次要的时刻/江水一直流.md"
+        },
+        {
+          "title": "我决定降落在这里",
+          "url": "/stories/一些次要的时刻/我决定降落在这里/",
+          "path": "stories/一些次要的时刻/我决定降落在这里.md"
+        },
+        {
+          "title": "我对于死亡的思考如下",
+          "url": "/stories/一些次要的时刻/我对于死亡的思考如下/",
+          "path": "stories/一些次要的时刻/我对于死亡的思考如下.md"
+        },
+        {
+          "title": "常回家看看",
+          "url": "/stories/一些次要的时刻/常回家看看/",
+          "path": "stories/一些次要的时刻/常回家看看.md"
+        },
+        {
+          "title": "如果鱼有时候也做梦",
+          "url": "/stories/一些次要的时刻/如果鱼有时候也做梦/",
+          "path": "stories/一些次要的时刻/如果鱼有时候也做梦.md"
+        },
+        {
+          "title": "没有风的地方",
+          "url": "/stories/一些次要的时刻/没有风的地方/",
+          "path": "stories/一些次要的时刻/没有风的地方.md"
+        }
+      ],
+      "number": 4,
+      "prev": "/stories/一些次要的时刻/我对于死亡的思考如下/",
+      "next": "/stories/一些次要的时刻/如果鱼有时候也做梦/",
+      "parent": null
+    },
+    "stories/一些次要的时刻/如果鱼有时候也做梦.md": {
+      "title": "一些次要的时刻",
+      "entry_url": "/posts/一些次要的时刻/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "江水一直流",
+          "url": "/stories/一些次要的时刻/江水一直流/",
+          "path": "stories/一些次要的时刻/江水一直流.md"
+        },
+        {
+          "title": "我决定降落在这里",
+          "url": "/stories/一些次要的时刻/我决定降落在这里/",
+          "path": "stories/一些次要的时刻/我决定降落在这里.md"
+        },
+        {
+          "title": "我对于死亡的思考如下",
+          "url": "/stories/一些次要的时刻/我对于死亡的思考如下/",
+          "path": "stories/一些次要的时刻/我对于死亡的思考如下.md"
+        },
+        {
+          "title": "常回家看看",
+          "url": "/stories/一些次要的时刻/常回家看看/",
+          "path": "stories/一些次要的时刻/常回家看看.md"
+        },
+        {
+          "title": "如果鱼有时候也做梦",
+          "url": "/stories/一些次要的时刻/如果鱼有时候也做梦/",
+          "path": "stories/一些次要的时刻/如果鱼有时候也做梦.md"
+        },
+        {
+          "title": "没有风的地方",
+          "url": "/stories/一些次要的时刻/没有风的地方/",
+          "path": "stories/一些次要的时刻/没有风的地方.md"
+        }
+      ],
+      "number": 5,
+      "prev": "/stories/一些次要的时刻/常回家看看/",
+      "next": "/stories/一些次要的时刻/没有风的地方/",
+      "parent": null
+    },
+    "stories/一些次要的时刻/没有风的地方.md": {
+      "title": "一些次要的时刻",
+      "entry_url": "/posts/一些次要的时刻/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "江水一直流",
+          "url": "/stories/一些次要的时刻/江水一直流/",
+          "path": "stories/一些次要的时刻/江水一直流.md"
+        },
+        {
+          "title": "我决定降落在这里",
+          "url": "/stories/一些次要的时刻/我决定降落在这里/",
+          "path": "stories/一些次要的时刻/我决定降落在这里.md"
+        },
+        {
+          "title": "我对于死亡的思考如下",
+          "url": "/stories/一些次要的时刻/我对于死亡的思考如下/",
+          "path": "stories/一些次要的时刻/我对于死亡的思考如下.md"
+        },
+        {
+          "title": "常回家看看",
+          "url": "/stories/一些次要的时刻/常回家看看/",
+          "path": "stories/一些次要的时刻/常回家看看.md"
+        },
+        {
+          "title": "如果鱼有时候也做梦",
+          "url": "/stories/一些次要的时刻/如果鱼有时候也做梦/",
+          "path": "stories/一些次要的时刻/如果鱼有时候也做梦.md"
+        },
+        {
+          "title": "没有风的地方",
+          "url": "/stories/一些次要的时刻/没有风的地方/",
+          "path": "stories/一些次要的时刻/没有风的地方.md"
+        }
+      ],
+      "number": 6,
+      "prev": "/stories/一些次要的时刻/如果鱼有时候也做梦/",
+      "next": "",
+      "parent": null
+    },
+    "posts/烧船.md": {
+      "title": "烧船",
+      "entry_url": "/posts/烧船/",
+      "is_entry": true,
+      "chapters": [
+        {
+          "title": "一个廉价的夜晚",
+          "url": "/stories/shaochuan/一个廉价的夜晚/",
+          "path": "stories/shaochuan/一个廉价的夜晚.md"
+        },
+        {
+          "title": "情殺案",
+          "url": "/stories/shaochuan/情殺案/",
+          "path": "stories/shaochuan/情殺案.md"
+        },
+        {
+          "title": "血观音",
+          "url": "/stories/shaochuan/血观音/",
+          "path": "stories/shaochuan/血观音.md"
+        },
+        {
+          "title": "请，超度我",
+          "url": "/stories/shaochuan/请超度我/",
+          "path": "stories/shaochuan/请超度我.md"
+        }
+      ],
+      "number": 0,
+      "prev": "",
+      "next": "/stories/shaochuan/一个廉价的夜晚/",
+      "parent": null
+    },
+    "stories/shaochuan/一个廉价的夜晚.md": {
+      "title": "烧船",
+      "entry_url": "/posts/烧船/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "一个廉价的夜晚",
+          "url": "/stories/shaochuan/一个廉价的夜晚/",
+          "path": "stories/shaochuan/一个廉价的夜晚.md"
+        },
+        {
+          "title": "情殺案",
+          "url": "/stories/shaochuan/情殺案/",
+          "path": "stories/shaochuan/情殺案.md"
+        },
+        {
+          "title": "血观音",
+          "url": "/stories/shaochuan/血观音/",
+          "path": "stories/shaochuan/血观音.md"
+        },
+        {
+          "title": "请，超度我",
+          "url": "/stories/shaochuan/请超度我/",
+          "path": "stories/shaochuan/请超度我.md"
+        }
+      ],
+      "number": 1,
+      "prev": "",
+      "next": "/stories/shaochuan/情殺案/",
+      "parent": null
+    },
+    "stories/shaochuan/情殺案.md": {
+      "title": "烧船",
+      "entry_url": "/posts/烧船/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "一个廉价的夜晚",
+          "url": "/stories/shaochuan/一个廉价的夜晚/",
+          "path": "stories/shaochuan/一个廉价的夜晚.md"
+        },
+        {
+          "title": "情殺案",
+          "url": "/stories/shaochuan/情殺案/",
+          "path": "stories/shaochuan/情殺案.md"
+        },
+        {
+          "title": "血观音",
+          "url": "/stories/shaochuan/血观音/",
+          "path": "stories/shaochuan/血观音.md"
+        },
+        {
+          "title": "请，超度我",
+          "url": "/stories/shaochuan/请超度我/",
+          "path": "stories/shaochuan/请超度我.md"
+        }
+      ],
+      "number": 2,
+      "prev": "/stories/shaochuan/一个廉价的夜晚/",
+      "next": "/stories/shaochuan/血观音/",
+      "parent": null
+    },
+    "stories/shaochuan/血观音.md": {
+      "title": "烧船",
+      "entry_url": "/posts/烧船/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "一个廉价的夜晚",
+          "url": "/stories/shaochuan/一个廉价的夜晚/",
+          "path": "stories/shaochuan/一个廉价的夜晚.md"
+        },
+        {
+          "title": "情殺案",
+          "url": "/stories/shaochuan/情殺案/",
+          "path": "stories/shaochuan/情殺案.md"
+        },
+        {
+          "title": "血观音",
+          "url": "/stories/shaochuan/血观音/",
+          "path": "stories/shaochuan/血观音.md"
+        },
+        {
+          "title": "请，超度我",
+          "url": "/stories/shaochuan/请超度我/",
+          "path": "stories/shaochuan/请超度我.md"
+        }
+      ],
+      "number": 3,
+      "prev": "/stories/shaochuan/情殺案/",
+      "next": "/stories/shaochuan/请超度我/",
+      "parent": null
+    },
+    "stories/shaochuan/请超度我.md": {
+      "title": "烧船",
+      "entry_url": "/posts/烧船/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "一个廉价的夜晚",
+          "url": "/stories/shaochuan/一个廉价的夜晚/",
+          "path": "stories/shaochuan/一个廉价的夜晚.md"
+        },
+        {
+          "title": "情殺案",
+          "url": "/stories/shaochuan/情殺案/",
+          "path": "stories/shaochuan/情殺案.md"
+        },
+        {
+          "title": "血观音",
+          "url": "/stories/shaochuan/血观音/",
+          "path": "stories/shaochuan/血观音.md"
+        },
+        {
+          "title": "请，超度我",
+          "url": "/stories/shaochuan/请超度我/",
+          "path": "stories/shaochuan/请超度我.md"
+        }
+      ],
+      "number": 4,
+      "prev": "/stories/shaochuan/血观音/",
+      "next": "",
+      "parent": null
+    },
+    "works/waterside.md": {
+      "title": "在水之涘",
+      "entry_url": "/works/waterside/",
+      "is_entry": true,
+      "chapters": [
+        {
+          "title": "滩涂",
+          "url": "/posts/滩涂/",
+          "path": "posts/滩涂.md"
+        },
+        {
+          "title": "劈你的雷正在路上",
+          "url": "/posts/劈你的雷正在路上/",
+          "path": "posts/劈你的雷正在路上.md"
+        }
+      ],
+      "number": 0,
+      "prev": "",
+      "next": "/posts/滩涂/",
+      "parent": null
+    },
+    "posts/滩涂.md": {
+      "title": "在水之涘",
+      "entry_url": "/works/waterside/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "滩涂",
+          "url": "/posts/滩涂/",
+          "path": "posts/滩涂.md"
+        },
+        {
+          "title": "劈你的雷正在路上",
+          "url": "/posts/劈你的雷正在路上/",
+          "path": "posts/劈你的雷正在路上.md"
+        }
+      ],
+      "number": 1,
+      "prev": "",
+      "next": "/posts/劈你的雷正在路上/",
+      "parent": null
+    },
+    "posts/劈你的雷正在路上.md": {
+      "title": "在水之涘",
+      "entry_url": "/works/waterside/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "滩涂",
+          "url": "/posts/滩涂/",
+          "path": "posts/滩涂.md"
+        },
+        {
+          "title": "劈你的雷正在路上",
+          "url": "/posts/劈你的雷正在路上/",
+          "path": "posts/劈你的雷正在路上.md"
+        }
+      ],
+      "number": 2,
+      "prev": "/posts/滩涂/",
+      "next": "",
+      "parent": null
+    },
+    "posts/十万个为什么.md": {
+      "title": "十万个为什么",
+      "entry_url": "/posts/十万个为什么/",
+      "is_entry": true,
+      "chapters": [
+        {
+          "title": "再见，北京。",
+          "url": "/stories/十万个为什么/再见北京/",
+          "path": "stories/十万个为什么/再见北京.md"
+        },
+        {
+          "title": "再见，天王星。",
+          "url": "/stories/十万个为什么/再见天王星/",
+          "path": "stories/十万个为什么/再见天王星.md"
+        },
+        {
+          "title": "再见，2007。",
+          "url": "/stories/十万个为什么/再见2007/",
+          "path": "stories/十万个为什么/再见2007.md"
+        },
+        {
+          "title": "再见，热带鱼。",
+          "url": "/stories/十万个为什么/再见热带鱼/",
+          "path": "stories/十万个为什么/再见热带鱼.md"
+        },
+        {
+          "title": "再见，栎鑫。",
+          "url": "/stories/十万个为什么/再见栎鑫/",
+          "path": "stories/十万个为什么/再见栎鑫.md"
+        }
+      ],
+      "number": 0,
+      "prev": "",
+      "next": "/stories/十万个为什么/再见北京/",
+      "parent": null
+    },
+    "stories/十万个为什么/再见北京.md": {
+      "title": "十万个为什么",
+      "entry_url": "/posts/十万个为什么/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "再见，北京。",
+          "url": "/stories/十万个为什么/再见北京/",
+          "path": "stories/十万个为什么/再见北京.md"
+        },
+        {
+          "title": "再见，天王星。",
+          "url": "/stories/十万个为什么/再见天王星/",
+          "path": "stories/十万个为什么/再见天王星.md"
+        },
+        {
+          "title": "再见，2007。",
+          "url": "/stories/十万个为什么/再见2007/",
+          "path": "stories/十万个为什么/再见2007.md"
+        },
+        {
+          "title": "再见，热带鱼。",
+          "url": "/stories/十万个为什么/再见热带鱼/",
+          "path": "stories/十万个为什么/再见热带鱼.md"
+        },
+        {
+          "title": "再见，栎鑫。",
+          "url": "/stories/十万个为什么/再见栎鑫/",
+          "path": "stories/十万个为什么/再见栎鑫.md"
+        }
+      ],
+      "number": 1,
+      "prev": "",
+      "next": "/stories/十万个为什么/再见天王星/",
+      "parent": null
+    },
+    "stories/十万个为什么/再见天王星.md": {
+      "title": "十万个为什么",
+      "entry_url": "/posts/十万个为什么/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "再见，北京。",
+          "url": "/stories/十万个为什么/再见北京/",
+          "path": "stories/十万个为什么/再见北京.md"
+        },
+        {
+          "title": "再见，天王星。",
+          "url": "/stories/十万个为什么/再见天王星/",
+          "path": "stories/十万个为什么/再见天王星.md"
+        },
+        {
+          "title": "再见，2007。",
+          "url": "/stories/十万个为什么/再见2007/",
+          "path": "stories/十万个为什么/再见2007.md"
+        },
+        {
+          "title": "再见，热带鱼。",
+          "url": "/stories/十万个为什么/再见热带鱼/",
+          "path": "stories/十万个为什么/再见热带鱼.md"
+        },
+        {
+          "title": "再见，栎鑫。",
+          "url": "/stories/十万个为什么/再见栎鑫/",
+          "path": "stories/十万个为什么/再见栎鑫.md"
+        }
+      ],
+      "number": 2,
+      "prev": "/stories/十万个为什么/再见北京/",
+      "next": "/stories/十万个为什么/再见2007/",
+      "parent": null
+    },
+    "stories/十万个为什么/再见2007.md": {
+      "title": "十万个为什么",
+      "entry_url": "/posts/十万个为什么/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "再见，北京。",
+          "url": "/stories/十万个为什么/再见北京/",
+          "path": "stories/十万个为什么/再见北京.md"
+        },
+        {
+          "title": "再见，天王星。",
+          "url": "/stories/十万个为什么/再见天王星/",
+          "path": "stories/十万个为什么/再见天王星.md"
+        },
+        {
+          "title": "再见，2007。",
+          "url": "/stories/十万个为什么/再见2007/",
+          "path": "stories/十万个为什么/再见2007.md"
+        },
+        {
+          "title": "再见，热带鱼。",
+          "url": "/stories/十万个为什么/再见热带鱼/",
+          "path": "stories/十万个为什么/再见热带鱼.md"
+        },
+        {
+          "title": "再见，栎鑫。",
+          "url": "/stories/十万个为什么/再见栎鑫/",
+          "path": "stories/十万个为什么/再见栎鑫.md"
+        }
+      ],
+      "number": 3,
+      "prev": "/stories/十万个为什么/再见天王星/",
+      "next": "/stories/十万个为什么/再见热带鱼/",
+      "parent": null
+    },
+    "stories/十万个为什么/再见热带鱼.md": {
+      "title": "十万个为什么",
+      "entry_url": "/posts/十万个为什么/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "再见，北京。",
+          "url": "/stories/十万个为什么/再见北京/",
+          "path": "stories/十万个为什么/再见北京.md"
+        },
+        {
+          "title": "再见，天王星。",
+          "url": "/stories/十万个为什么/再见天王星/",
+          "path": "stories/十万个为什么/再见天王星.md"
+        },
+        {
+          "title": "再见，2007。",
+          "url": "/stories/十万个为什么/再见2007/",
+          "path": "stories/十万个为什么/再见2007.md"
+        },
+        {
+          "title": "再见，热带鱼。",
+          "url": "/stories/十万个为什么/再见热带鱼/",
+          "path": "stories/十万个为什么/再见热带鱼.md"
+        },
+        {
+          "title": "再见，栎鑫。",
+          "url": "/stories/十万个为什么/再见栎鑫/",
+          "path": "stories/十万个为什么/再见栎鑫.md"
+        }
+      ],
+      "number": 4,
+      "prev": "/stories/十万个为什么/再见2007/",
+      "next": "/stories/十万个为什么/再见栎鑫/",
+      "parent": null
+    },
+    "stories/十万个为什么/再见栎鑫.md": {
+      "title": "十万个为什么",
+      "entry_url": "/posts/十万个为什么/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "再见，北京。",
+          "url": "/stories/十万个为什么/再见北京/",
+          "path": "stories/十万个为什么/再见北京.md"
+        },
+        {
+          "title": "再见，天王星。",
+          "url": "/stories/十万个为什么/再见天王星/",
+          "path": "stories/十万个为什么/再见天王星.md"
+        },
+        {
+          "title": "再见，2007。",
+          "url": "/stories/十万个为什么/再见2007/",
+          "path": "stories/十万个为什么/再见2007.md"
+        },
+        {
+          "title": "再见，热带鱼。",
+          "url": "/stories/十万个为什么/再见热带鱼/",
+          "path": "stories/十万个为什么/再见热带鱼.md"
+        },
+        {
+          "title": "再见，栎鑫。",
+          "url": "/stories/十万个为什么/再见栎鑫/",
+          "path": "stories/十万个为什么/再见栎鑫.md"
+        }
+      ],
+      "number": 5,
+      "prev": "/stories/十万个为什么/再见热带鱼/",
+      "next": "",
+      "parent": null
+    },
+    "posts/大世界.md": {
+      "title": "大世界",
+      "entry_url": "/posts/大世界/",
+      "is_entry": true,
+      "chapters": [
+        {
+          "title": "威尼斯人",
+          "url": "/stories/大世界/威尼斯人/",
+          "path": "stories/大世界/威尼斯人.md"
+        },
+        {
+          "title": "玉龙雪山",
+          "url": "/stories/大世界/玉龙雪山/",
+          "path": "stories/大世界/玉龙雪山.md"
+        }
+      ],
+      "number": 0,
+      "prev": "",
+      "next": "/stories/大世界/威尼斯人/",
+      "parent": null
+    },
+    "stories/大世界/威尼斯人.md": {
+      "title": "大世界",
+      "entry_url": "/posts/大世界/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "威尼斯人",
+          "url": "/stories/大世界/威尼斯人/",
+          "path": "stories/大世界/威尼斯人.md"
+        },
+        {
+          "title": "玉龙雪山",
+          "url": "/stories/大世界/玉龙雪山/",
+          "path": "stories/大世界/玉龙雪山.md"
+        }
+      ],
+      "number": 1,
+      "prev": "",
+      "next": "/stories/大世界/玉龙雪山/",
+      "parent": null
+    },
+    "stories/大世界/玉龙雪山.md": {
+      "title": "大世界",
+      "entry_url": "/posts/大世界/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "威尼斯人",
+          "url": "/stories/大世界/威尼斯人/",
+          "path": "stories/大世界/威尼斯人.md"
+        },
+        {
+          "title": "玉龙雪山",
+          "url": "/stories/大世界/玉龙雪山/",
+          "path": "stories/大世界/玉龙雪山.md"
+        }
+      ],
+      "number": 2,
+      "prev": "/stories/大世界/威尼斯人/",
+      "next": "",
+      "parent": null
+    },
+    "posts/夜以继日.md": {
+      "title": "夜以继日",
+      "entry_url": "/posts/夜以继日/",
+      "is_entry": true,
+      "chapters": [
+        {
+          "title": "关下灯",
+          "url": "/stories/夜以继日/关下灯/",
+          "path": "stories/夜以继日/关下灯.md"
+        },
+        {
+          "title": "红眼睛",
+          "url": "/stories/夜以继日/红眼睛/",
+          "path": "stories/夜以继日/红眼睛.md"
+        }
+      ],
+      "number": 0,
+      "prev": "",
+      "next": "/stories/夜以继日/关下灯/",
+      "parent": null
+    },
+    "stories/夜以继日/关下灯.md": {
+      "title": "夜以继日",
+      "entry_url": "/posts/夜以继日/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "关下灯",
+          "url": "/stories/夜以继日/关下灯/",
+          "path": "stories/夜以继日/关下灯.md"
+        },
+        {
+          "title": "红眼睛",
+          "url": "/stories/夜以继日/红眼睛/",
+          "path": "stories/夜以继日/红眼睛.md"
+        }
+      ],
+      "number": 1,
+      "prev": "",
+      "next": "/stories/夜以继日/红眼睛/",
+      "parent": null
+    },
+    "stories/夜以继日/红眼睛.md": {
+      "title": "夜以继日",
+      "entry_url": "/posts/夜以继日/",
+      "is_entry": false,
+      "chapters": [
+        {
+          "title": "关下灯",
+          "url": "/stories/夜以继日/关下灯/",
+          "path": "stories/夜以继日/关下灯.md"
+        },
+        {
+          "title": "红眼睛",
+          "url": "/stories/夜以继日/红眼睛/",
+          "path": "stories/夜以继日/红眼睛.md"
+        }
+      ],
+      "number": 2,
+      "prev": "/stories/夜以继日/关下灯/",
+      "next": "",
+      "parent": null
+    }
+  },
+  "profile": "1 请叫我小反<br>\n2 酵种 / elecold / 脆鸡堡<br>\n3 我就一个马甲吗？我有好多马甲的。<br>\n4 已确诊不爱打冒号引号的绝症<br>\n5 产出无聊的，臃肿的，满足个人喜好的，三观经不起推敲的同人文<br>\n6 欢迎对面包师指指点点：[快用POME来向我匿名发问！](https://pome.vip/b5a0ce32dc)<br>\n7 我的图片站:[1uE2n1g](https://1ue2n1g.jiaozhong.xyz/)<br>",
+  "slogan": "面包的内核是发酵",
+  "pairing": "陈楚生&王栎鑫（暂时只有这个款式）："
+}

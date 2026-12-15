@@ -1,0 +1,183 @@
+.vintage-map-card {
+    position: relative;
+    width: 92vw;
+    max-width: 960px;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 2.2em 0;
+    padding: 0; 
+    background-color: #dfd9cd;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45); 
+    border-radius: 3px;
+    overflow: hidden;
+    box-sizing: border-box;
+  }
+.map-viewport {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 3.8; 
+    overflow: hidden;
+  }
+.map-canvas {
+    position: relative;
+    width: 165%;
+    top: -45%;
+    left: -48%;
+  }
+.china-map-bg {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    filter: sepia(0.6) contrast(0.92) brightness(0.94);
+    opacity: 0.62;
+    mix-blend-mode: multiply;
+  }
+.map-pin,
+  .map-pin:link,
+  .map-pin:visited,
+  .map-pin:hover,
+  .map-pin:active {
+    position: absolute;
+    cursor: pointer;
+    text-decoration: none !important;
+    border-bottom: none !important;
+    z-index: 10;
+  }
+.pin-dot {
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: translate(-50%, -50%);
+    width: clamp(9px, 1.1vw, 13px);
+    height: clamp(9px, 1.1vw, 13px);
+    background-color: #4f5d63; 
+    border: 2px solid #dfd9cd; 
+    border-radius: 50%;
+    box-shadow: 0 0 0 2px rgba(79, 93, 99, 0.35);
+    transition: transform 0.28s ease, background-color 0.28s ease, box-shadow 0.28s ease;
+  }
+.map-pin:hover .pin-dot {
+    transform: translate(-50%, -50%) scale(1.38);
+    background-color: #303D42; 
+    box-shadow: 0 0 0 5px rgba(79, 93, 99, 0.25);
+  }
+.pin-label {
+    position: absolute;
+    top: 0;
+    left: clamp(11px, 1.3vw, 16px);
+    transform: translateY(-50%);
+    font-size: clamp(0.82rem, 1.1vw, 1rem);
+    font-weight: 600;
+    color: #3d3126 !important;
+    background: transparent;
+    padding: 0 2px;
+    text-decoration: none !important;
+    border-bottom: none !important;
+    text-shadow:
+      -1px -1px 0 rgba(223, 217, 205, 0.85),
+       1px -1px 0 rgba(223, 217, 205, 0.85),
+      -1px  1px 0 rgba(223, 217, 205, 0.85),
+       1px  1px 0 rgba(223, 217, 205, 0.85),
+       0    0   6px rgba(223, 217, 205, 0.9);
+    white-space: nowrap;
+    letter-spacing: 0.08em;
+    transition: color 0.25s ease;
+  }
+.map-pin:hover .pin-label {
+    color: #303D42 !important;
+    text-decoration: none !important;
+    border-bottom: none !important;
+  }
+.pin-note {
+    position: absolute;
+    bottom: calc(100% + 12px); 
+    left: 0;
+    transform: translate(-25%, 6px);
+    background-color: #303D42; 
+    color: #C5A77B !important; 
+    font-size: clamp(0.76rem, 0.92vw, 0.88rem);
+    line-height: 1.5 !important;
+    letter-spacing: 0.05em !important;
+    padding: 6px 11px;
+    border-radius: 2px;
+    border-left: 2px solid #C5A77B;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s ease, transform 0.25s ease;
+    z-index: 20;
+  }
+.map-pin:hover .pin-note {
+    opacity: 1;
+    transform: translate(-25%, 0);
+  }
+.vintage-map-card .map-connections {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 5;
+  }
+.vintage-map-card .route-line {
+    fill: none;
+    stroke-width: 1.15px;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    vector-effect: non-scaling-stroke;
+  }
+.vintage-map-card .line-venetian {
+    stroke: rgba(79, 93, 99, 0.48);
+  }
+.vintage-map-card .line-lijiang {
+    stroke: rgba(125, 86, 70, 0.48);
+  }
+.vintage-map-card .pin-dot {
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: translate(-50%, -50%);
+    width: 8px;
+    height: 8px;
+    border: none;
+    border-radius: 50%;
+    box-shadow: none;
+    transition: transform 0.25s ease, opacity 0.25s ease;
+  }
+.vintage-map-card .map-pin-sub .pin-dot {
+    width: 6px;
+    height: 6px;
+    border: none;
+    box-shadow: none;
+  }
+.vintage-map-card .group-venetian .pin-dot {
+    background-color: rgba(79, 93, 99, 0.85);
+  }
+.vintage-map-card .group-lijiang .pin-dot {
+    background-color: rgba(125, 86, 70, 0.85);
+  }
+.vintage-map-card .map-pin:hover .pin-dot {
+    transform: translate(-50%, -50%) scale(1.25);
+  }
+.vintage-map-card .map-pin:hover {
+  z-index: 30;
+}
+.vintage-map-card .map-pin-sub {
+  cursor: default;
+}
+.vintage-map-card .map-pin-sub .pin-label {
+  display: inline-block;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+.vintage-map-card .map-pin-sub:hover .pin-label {
+  opacity: 0.88;
+}
+.vintage-map-card .map-pin-sub:hover .pin-dot {
+  transform: translate(-50%, -50%) scale(1.25);
+}
