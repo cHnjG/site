@@ -120,7 +120,7 @@
                 {{ $body = replace $body $old (printf `style="%s"` $style) }}
                 {{ end }}
                 {{ if and $has $nav.next }}
-                {{ $body = replaceRE `(?is)<p\b[^>]*>\s*→\s*(?:&emsp;|&nbsp;|&#8195;|\s|　)*<a\b[^>]*href=["'][^"']*/stories/[^"']+["'][^>]*>[^<]*</a>\s*</p>` "" $body }}
+                {{ $body = replaceRE `(?is)<p\b[^>]*>[\s\p{Zs}]*→(?:[\s\p{Zs}]|&emsp;|&nbsp;|&#8195;|&#160;|&#x2003;)*<a\b[^>]*href=["'][^"']*/stories/[^"']+["'][^>]*>.*?</a>[\s\p{Zs}]*</p>` "" $body }}
                 {{ end }}
                 {{/* 仅在网页渲染时清除段首全角空格、不换行空格；保留空白分段。 */}}
                 {{ $body = replaceRE `(?i)(<p\b[^>]*>)(?:[ \t\r\n]*(?:　|\x{00a0}|&nbsp;|&#160;|&#x0*a0;|&emsp;|&#8195;|&#x2003;))+([^\s　\x{00a0}<&])` "$1$2" $body }}

@@ -44,7 +44,9 @@
                         {{ end }}
                     </div>
                     {{ end }}
-                    <div class="summary">{{ .summary | safeHTML }}</div>
+                    <div class="summary">
+                        {{ replace .summary "&emsp;&emsp;" "" | safeHTML }}
+                    </div>
                 </div>
             </article>
             {{ end }}

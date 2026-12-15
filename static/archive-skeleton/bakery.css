@@ -248,8 +248,9 @@ a:focus-visible,button:focus-visible {
 }
 
 .about-panel h2 {
-    margin-bottom:0;
-    font-weight:400;
+    font-family: "roc-grotesk-wide", sans-serif;
+    font-weight: 500;
+    margin-bottom: 0;
 }
 
 /* 手机端独立设置 */
