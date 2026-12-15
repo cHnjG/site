@@ -1,0 +1,13 @@
+{{ $note := replaceRE `(?is)<style\b[^>]*>.*?</style\s*>` "" .Content }}
+{{ $note = replaceRE `(?s)<!--.*?-->` "" $note }}
+{{ $map := "" }}{{ with findRE `(?is)<div class="vintage-map-card">.*` $note 1 }}{{ $map = index . 0 }}{{ $note = replace $note $map "" }}{{ end }}
+{{ $note = replaceRE `(?im)^[ \t]*<h[1-6]\b[^>]*>[^\r\n]*<a\b[^>]*href=["'][^"']*/stories/[^"']+["'][^\r\n]*</h[1-6]>[ \t]*$` "" $note }}
+{{ $note = replaceRE `(?is)<div\b[^>]*style="column-count:\s*2;[^>]*>\s*(?:<div>\s*<a\b[^>]*href=["'][^"']*/stories/[^"']+["'][^>]*>.*?</a>\s*</div>\s*)+</div>` "" $note }}
+{{ $note = replace $note `<details class="warning-collapse">` `<details class="warning-collapse" open>` }}
+{{ $note = replaceRE `(?is)\sstyle\s*=\s*"[^"]*"` "" $note }}
+{{ $note = replaceRE `(?is)<p\b[^>]*>\s*(?:&nbsp;|&#160;|\s|<br\s*/?>)*</p>` "" $note }}
+{{ $note = replaceRE `(?is)(?:\s*<br\s*/?>\s*){2,}` "<br>" $note }}
+{{ $note = replaceRE `(?is)^(?:\s|<br\s*/?>)+|(?:\s|<br\s*/?>)+$` "" $note }}
+{{ if or (ne (replaceRE `^\s+|\s+$` "" ($note | plainify)) "") $map }}
+<aside class="toc-note" aria-label="原作品说明与阅读预警">{{ $note | safeHTML }}{{ if $map }}<details class="toc-map"><summary>地图</summary>{{ $map | safeHTML }}</details>{{ end }}</aside>
+{{ end }}
