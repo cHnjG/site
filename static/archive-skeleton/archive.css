@@ -60,3 +60,23 @@ body,button,input,textarea,select{font-family:var(--sans)}
 .reader-date{font-size:12px;color:#6d6861;margin-top:35px}.book-comments{margin:30px 0 15px;padding-top:20px;border-top:1px solid var(--line)}.book-comments .tk-avatar,.book-comments .tk-avatar img,.book-comments img.tk-avatar{width:44px!important;height:44px!important;min-width:44px!important;max-width:44px!important;object-fit:cover;border-radius:4px;display:inline-block}.book-comments img{display:inline-block}
 .book-text .vintage-map-card{max-width:100%;overflow:hidden}.book-text .vintage-map-card img{max-width:none}
 @media(max-width:760px){.archive-body{background:var(--paper)}.work-info .summary{font-size:14px}}
+
+
+/* Directory note and final reading typography (V0.8.1). */
+:root{--sans:"roc-grotesk","Roc Grotesk","Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif}
+.book-toc .toc-layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px;align-items:start}
+.book-toc .toc-listing ul,.book-toc .toc-listing .toc-return{width:100%;max-width:none}
+.book-toc .toc-home{font-size:12px;color:#77736b;margin-top:25px}
+.toc-note{margin:48px 0 0;padding:14px 15px;background:#e1e0dc;color:#44433f;box-shadow:1px 2px 5px #17171712;font-size:12px;line-height:1.65;overflow-wrap:anywhere;max-width:100%;min-width:0}
+.toc-note p,.toc-note div,.toc-note blockquote{margin:0 0 .8em;padding:0;border:0;font:inherit;color:inherit}
+.toc-note p:last-child,.toc-note div:last-child,.toc-note blockquote:last-child{margin-bottom:0}
+.toc-note strong,.toc-note b{font-weight:500}.toc-note h1,.toc-note h2,.toc-note h3{font-size:inherit;font-weight:500;margin:.8em 0}
+.toc-note a{text-decoration:underline;text-underline-offset:2px}.toc-note .quiet-rating{display:block;font-size:11px;color:#66635f;margin-bottom:.6em}
+.toc-note details{font-size:inherit;margin:.5em 0 .8em}.toc-note summary{cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+.toc-note .summary-box{background:none;border:0;padding:0;margin:0 0 .8em}
+.toc-note .vintage-map-card{width:100%;max-width:100%;margin:.5em 0 0;left:auto;transform:none;box-shadow:none}
+.book-bar [data-toc-toggle]:focus:not(:focus-visible){outline:none}
+@media(max-width:480px){.book-toc .toc-layout{grid-template-columns:1fr;gap:12px}.book-toc .toc-listing ul{width:65%;padding-right:8px}.toc-note{margin:0 0 20px 12%;max-width:88%;padding:12px 14px}.book-toc .toc-home{margin-top:16px}}
+.book-content{padding-inline:12px}
+.book-text{font-size:14.5px}
+@media(max-width:760px){.book-content{padding-inline:6px}.book-text{font-size:15px}}
