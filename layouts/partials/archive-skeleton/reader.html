@@ -38,6 +38,17 @@
     {{ end }}
 {{ end }}
 
+{{/* 绿洲：仅当章图与第三人称引入都存在时启用电影阅读版。 */}}
+{{ $oasis := dict }}
+{{ $oasisIntroPattern := `(?is)<div\s+class=["']narrative-intro["']\s*>.*?</div\s*>` }}
+{{ with $reading.File }}
+    {{ with index $.Site.Data.oasis .Path }}
+        {{ if and (fileExists (printf "static/%s" .image)) (eq (len (findRE $oasisIntroPattern $reading.Content)) 1) }}
+            {{ $oasis = . }}
+        {{ end }}
+    {{ end }}
+{{ end }}
+
 <!doctype html>
 <html lang="zh-CN">
     <head>
@@ -54,13 +65,18 @@
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aplayer/dist/APlayer.min.css">
         <script src="https://cdn.jsdelivr.net/npm/aplayer/dist/APlayer.min.js"></script>
         <script defer src="{{ "archive-skeleton/archive.js" | relURL }}"></script>
+        {{ if $oasis }}
+        <link rel="stylesheet" href="{{ "oasis/reader.css" | relURL }}">
+        <script>document.documentElement.classList.add("oasis-js");</script>
+        <script defer src="{{ "oasis/reader.js" | relURL }}"></script>
+        {{ end }}
         {{ if $reading.HasShortcode "sms" }}
         <link rel="stylesheet" href="{{ "100000-whys/sms.css" | relURL }}">
         <script defer src="{{ "100000-whys/sms.js" | relURL }}"></script>
         {{ end }}
         <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
     </head>
-    <body class="reader-body">
+    <body class="reader-body{{ if $oasis }} oasis-reader{{ end }}">
         <main class="book{{ if $entry }} is-toc-open{{ end }}"{{ if $entry }} data-default-toc="true"{{ end }}>
 
             <!-- 页眉：返回首页 / 作品目录 -->
@@ -105,6 +121,7 @@
 
             <!-- 阅读页正文 -->
             <div class="book-content"{{ if $entry }} inert{{ end }}>
+                {{ if not $oasis }}
                 <header class="book-title book-top" id="book-top">
                     {{ if and $has (not $nav.is_entry) }}
                     <p class="work-name">{{ printf "%02d" (int $nav.number) }}
@@ -114,6 +131,7 @@
                     {{ $reading.Title }}
                     </h1>
                 </header>
+                {{ end }}
                 {{/* 正文处理：仅调整网页显示，不修改小说原稿。 */}}
                 {{ $body := replaceRE `(?is)<style\b[^>]*>.*?</style\s*>` "" $reading.Content }}
                 {{ range findRE `(?is)style\s*=\s*"[^"]*"` $body }}
@@ -128,9 +146,40 @@
                 {{ end }}
                 {{/* 仅在网页渲染时清除段首全角空格、不换行空格；保留空白分段。 */}}
                 {{ $body = replaceRE `(?i)(<p\b[^>]*>)(?:[ \t\r\n]*(?:　|\x{00a0}|&nbsp;|&#160;|&#x0*a0;|&emsp;|&#8195;|&#x2003;))+([^\s　\x{00a0}<&])` "$1$2" $body }}
+                {{ if $oasis }}
+                {{/* 完整引入与后续正文分层显示；原 Markdown 不变。 */}}
+                {{ $intro := index (findRE $oasisIntroPattern $body 1) 0 }}
+                {{ $parts := split $body $intro }}
+                <section class="oasis-opening" aria-label="{{ $reading.Title }} · 第三人称引入"
+                    style="{{ printf "--oasis-shade: %v; --oasis-mobile-position: %s;" $oasis.shade $oasis.mobilePosition | safeCSS }}">
+                    <div class="oasis-still" aria-hidden="true">
+                        <img src="{{ $oasis.image | relURL }}" alt="" decoding="async" fetchpriority="high">
+                    </div>
+                    <div class="oasis-copy book-text">
+                        <header class="book-title book-top" id="book-top">
+                            {{ if and $has (not $nav.is_entry) }}
+                            <p class="work-name">{{ printf "%02d" (int $nav.number) }}</p>
+                            {{ end }}
+                            <h1>{{ $reading.Title }}</h1>
+                        </header>
+                        {{ index $parts 0 | safeHTML }}
+                        {{ $intro | safeHTML }}
+                        <div class="oasis-credit">
+                            {{ $oasis.film }}<br>
+                            {{ $oasis.director }}
+                        </div>
+                    </div>
+                    <div class="oasis-fade" aria-hidden="true"></div>
+                </section>
+                <div class="oasis-paper" id="oasis-paper">
+                    <article class="book-text">
+                        {{ index $parts 1 | safeHTML }}
+                    </article>
+                {{ else }}
                 <article class="book-text">
                     {{ $body | safeHTML }}
                 </article>
+                {{ end }}
                 {{ if not $reading.Date.IsZero }}
                 <p class="reader-date">
                 {{ $reading.Date.Format "2006.01.02" }}
@@ -159,6 +208,7 @@
                     </div>
                 </section>
                 {{ end }}
+                {{ if $oasis }}</div>{{ end }}
             </div>
         </main>
         {{ if ne $reading.Section "works" }}<script src="https://cdn.jsdelivr.net/npm/twikoo@1.7.9/dist/twikoo.all.min.js"></script>
