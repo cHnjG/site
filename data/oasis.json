@@ -1,0 +1,66 @@
+{
+  "stories/绿洲/火鸟.md": {
+    "image": "oasis/stills/firebird.jpg",
+    "film": "恐怖分子 / The Terrorizers, 1986",
+    "director": "Edward Yang",
+    "shade": 0.49,
+    "position": "center",
+    "mobilePosition": "58% center"
+  },
+  "stories/绿洲/火星.md": {
+    "image": "oasis/stills/spark.jpg",
+    "film": "重庆森林 / Chungking Express, 1994",
+    "director": "Wong Kar-wai",
+    "shade": 0.24,
+    "position": "center",
+    "mobilePosition": "63% center"
+  },
+  "stories/绿洲/火舌.md": {
+    "image": "oasis/stills/tongue.jpg",
+    "film": "花样年华 / In the Mood for Love, 2000",
+    "director": "Wong Kar-wai",
+    "shade": 0.22,
+    "position": "center",
+    "mobilePosition": "44% center"
+  },
+  "stories/绿洲/火海.md": {
+    "image": "oasis/stills/sea.jpg",
+    "film": "人人都找猫 / Chacun cherche son chat, 1996",
+    "director": "Cédric Klapisch",
+    "shade": 0.29,
+    "position": "center",
+    "mobilePosition": "35% center"
+  },
+  "stories/绿洲/火场.md": {
+    "image": "oasis/stills/field.jpg",
+    "film": "苏州河 / Suzhou River, 2000",
+    "director": "Lou Ye",
+    "shade": 0.44,
+    "position": "center",
+    "mobilePosition": "50% center"
+  },
+  "stories/绿洲/火种.md": {
+    "image": "oasis/stills/seed.jpg",
+    "film": "千禧曼波 / Millennium Mambo, 2001",
+    "director": "Hou Hsiao-hsien",
+    "shade": 0.12,
+    "position": "center",
+    "mobilePosition": "45% center"
+  },
+  "stories/绿洲/火神.md": {
+    "image": "oasis/stills/god.jpg",
+    "film": "不散 / Goodbye, Dragon Inn, 2003",
+    "director": "Tsai Ming-liang",
+    "shade": 0.06,
+    "position": "center",
+    "mobilePosition": "45% center"
+  },
+  "stories/绿洲/火把.md": {
+    "image": "oasis/stills/torch.jpg",
+    "film": "旺角卡门 / As Tears Go By, 1988",
+    "director": "Wong Kar-wai",
+    "shade": 0.19,
+    "position": "center",
+    "mobilePosition": "38% center"
+  }
+}

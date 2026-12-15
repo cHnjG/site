@@ -1,0 +1,218 @@
+/* 《绿洲》：银幕 → 纸张。只作用于八章及其作品目录。 */
+body.oasis-reader {
+    --paper: #cfd5ce;
+    --oasis-paper-rgb: 207 213 206;
+    --ink: #563830;
+    --line: #b7beb5;
+    --outside: #171717;
+    --book-width: 600px;
+    --book-edge: 28px;
+    padding: 0;
+    background: var(--outside);
+    color: var(--ink);
+}
+
+/* 同一滚动容器承载完整引入、正文及原站章节导航。 */
+.oasis-reader .book {
+    width: 100%;
+    max-width: none;
+    padding: 0;
+    background: var(--outside);
+    overflow-x: hidden;
+}
+
+.oasis-reader .book-content {
+    padding: 0;
+    min-height: 100%;
+}
+
+/* 图像固定；前景文字随原生滚动移动。 */
+.oasis-opening {
+    position: relative;
+    isolation: isolate;
+    overflow: clip;
+}
+
+.oasis-still {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    height: 100dvh;
+    margin-bottom: -100vh;
+    margin-bottom: -100dvh;
+    z-index: -1;
+    background: #171717;
+}
+
+.oasis-still img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    object-position: center;
+}
+
+.oasis-still::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgb(0 0 0 / var(--oasis-shade, .3));
+}
+
+.oasis-copy {
+    max-width: 600px;
+    margin: 0 auto;
+    min-height: calc(100vh - 120px);
+    min-height: calc(100dvh - 120px);
+    padding: clamp(106px, 22vh, 210px) 36px 4vh;
+    color: #fff;
+    text-shadow: 0 1px 5px #0007;
+}
+
+.oasis-copy .book-title,
+.oasis-copy .book-title h1,
+.oasis-copy .book-title .work-name,
+.oasis-copy .narrative-intro,
+.oasis-copy .narrative-intro p,
+.oasis-copy .narrative-intro em {
+    color: #fff;
+    background: transparent;
+}
+
+.oasis-credit {
+    margin-top: 2.5rem;
+    color: rgb(255 255 255 / .78);
+    font-size: 11px;
+    line-height: 1.55;
+    text-align: right;
+    font-style: normal;
+    letter-spacing: .02em;
+}
+
+/* 一次连续渐变：桌面两侧变黑，中央成为浅灰绿纸。 */
+.oasis-fade {
+    height: clamp(200px, 45vh, 440px);
+    width: 100%;
+    position: relative;
+    background: linear-gradient(to bottom, transparent 0%, rgb(23 23 23 / .25) 26%, var(--outside) 100%);
+}
+
+.oasis-fade::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    width: min(100%, 600px);
+    margin-inline: auto;
+    background: linear-gradient(to bottom, transparent 0%, transparent 42%, rgb(var(--oasis-paper-rgb) / .18) 62%, var(--paper) 100%);
+}
+
+.oasis-paper {
+    position: relative;
+    width: min(100%, 600px);
+    min-height: calc(100dvh + 190px);
+    margin: -1px auto 0;
+    padding: 90px 36px 24px;
+    background: var(--paper);
+}
+
+/* 保留原站页眉的尺寸、导航及键盘操作。
+   引入阶段无页眉，进入纸张后只淡入，不再移动。 */
+.oasis-reader .book-bar {
+    position: fixed;
+    top: var(--book-edge);
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(100%, var(--book-width));
+    padding: 0 24px;
+    background: var(--paper);
+    color: var(--ink);
+    border: 0;
+    box-shadow: none;
+    transition: opacity .28s ease, visibility .28s;
+}
+
+.oasis-reader .book-bar .book-menu-title {
+    display: block;
+}
+
+html.oasis-js .oasis-reader:not(.oasis-on-paper) .book:not(.is-toc-open) .book-bar {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.oasis-reader.oasis-on-paper::before,
+.oasis-reader.oasis-on-paper::after {
+    content: "";
+    position: fixed;
+    left: 0;
+    right: 0;
+    height: var(--book-edge);
+    background: var(--outside);
+    pointer-events: none;
+    z-index: 8;
+}
+.oasis-reader.oasis-on-paper::before { top: 0; }
+.oasis-reader.oasis-on-paper::after { bottom: 0; }
+
+/* 原目录和预警便签保持可用；打开时独立显示纸页。 */
+.oasis-reader .book.is-toc-open {
+    background: var(--outside);
+}
+
+.oasis-reader .book.is-toc-open .book-content {
+    visibility: hidden;
+}
+
+.oasis-reader .book-toc {
+    background: var(--paper);
+}
+
+.oasis-reader .book.is-toc-open .book-bar {
+    background: transparent;
+    opacity: 1;
+    visibility: visible;
+}
+
+@media (max-width: 760px) {
+    body.oasis-reader {
+        --book-edge: 0px;
+        --book-width: 100vw;
+        background: var(--paper);
+    }
+
+    .oasis-copy {
+        padding: 112px 26px 4vh;
+    }
+
+    .oasis-still img {
+        object-position: var(--oasis-mobile-position, 58% center);
+    }
+
+    .oasis-credit {
+        font-size: 10.5px;
+        margin-top: 2rem;
+    }
+
+    .oasis-fade {
+        background: linear-gradient(to bottom, transparent 0%, rgb(var(--oasis-paper-rgb) / .12) 22%, var(--paper) 98%, var(--paper) 100%);
+    }
+
+    .oasis-fade::after {
+        display: none;
+    }
+
+    .oasis-paper {
+        min-height: 100dvh;
+        padding: 65px 26px 24px;
+    }
+
+    .oasis-reader .book-bar {
+        padding: 0 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .oasis-reader .book-bar { transition: none; }
+}
