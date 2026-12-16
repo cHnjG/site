@@ -132,8 +132,9 @@ body.oasis-reader {
     transition: opacity .28s ease, visibility .28s;
 }
 
-.oasis-reader .book-bar .book-menu-title {
-    display: block;
+/* 与其他作品一致：正文只显示目录图标，打开目录才显示书名。 */
+.oasis-reader .book:not(.is-toc-open) .book-menu-title {
+    display: none;
 }
 
 html.oasis-js .oasis-reader:not(.oasis-on-paper) .book:not(.is-toc-open) .book-bar {
